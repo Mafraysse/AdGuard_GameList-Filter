@@ -54,7 +54,7 @@ Les profils utilisent le filtre web intégré d'Apple (`com.apple.webcontent-fil
 - Les trois profils peuvent être installés **ensemble** sur le même appareil.
 - Contrairement à AdGuard, un profil ne se met pas à jour tout seul : réinstallez-le pour appliquer une nouvelle version. Il remplace alors l'ancien.
 
-> ⚠️ **Limite Apple :** la [documentation d'Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommande de ne pas dépasser **500 adresses** dans `DenyListURLs`. Le profil messageries respecte cette limite, mais les profils jeux (~9 700 adresses) et réseaux sociaux (~1 900) la dépassent largement, car chaque domaine y figure en `https://` et en `http://`. Apple ne précise pas ce qui se passe au-delà : testez le blocage sur un appareil avant tout déploiement. Pour une couverture complète, préférez AdGuard Home.
+> ⚠️ **Limite Apple :** la [documentation d'Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommande de ne pas dépasser **500 adresses** dans `DenyListURLs`. Chaque domaine n'y figure qu'une fois, en `https://`. Le profil messageries respecte cette limite, mais les profils jeux (~4 800 adresses) et réseaux sociaux (~970) la dépassent. Apple ne précise pas ce qui se passe au-delà : testez le blocage sur un appareil avant tout déploiement. Pour une couverture complète, préférez AdGuard Home.
 
 ### Organisation du dépôt
 
@@ -168,7 +168,7 @@ The profiles use Apple's built-in web content filter (`com.apple.webcontent-filt
 - All three profiles can be installed **together** on the same device.
 - Unlike AdGuard lists, a profile does not update itself: reinstall it to apply a new version. The new version replaces the old one.
 
-> ⚠️ **Apple limit:** [Apple's documentation](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommends no more than **500 URLs** in `DenyListURLs`. The messaging profile is within this limit, but the games (~9,700 URLs) and social networks (~1,900) profiles exceed it by far, because each domain is listed with both `https://` and `http://`. Apple does not say what happens beyond the limit: test blocking on a device before deploying. For full coverage, use AdGuard Home instead.
+> ⚠️ **Apple limit:** [Apple's documentation](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommends no more than **500 URLs** in `DenyListURLs`. Each domain is listed only once, with `https://`. The messaging profile is within this limit, but the games (~4,800 URLs) and social networks (~970) profiles exceed it. Apple does not say what happens beyond the limit: test blocking on a device before deploying. For full coverage, use AdGuard Home instead.
 
 ### Repository layout
 

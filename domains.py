@@ -180,10 +180,9 @@ def render_mobileconfig(cat, entries):
     payload_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, filter_id)).upper()
     content_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, filter_id + ".content")).upper()
     name = escape(cat.name)
-    urls = "".join(
-        f"\t\t\t\t<string>{scheme}://{escape(e)}</string>\n"
-        for e in entries for scheme in ("https", "http")
-    )
+    # Une seule adresse par domaine, en https:// : Apple recommande au plus
+    # 500 adresses dans DenyListURLs.
+    urls = "".join(f"\t\t\t\t<string>https://{escape(e)}</string>\n" for e in entries)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">

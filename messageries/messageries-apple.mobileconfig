@@ -36,113 +36,59 @@
 			<key>DenyListURLs</key>
 			<array>
 				<string>https://comments.app</string>
-				<string>http://comments.app</string>
 				<string>https://contest.com</string>
-				<string>http://contest.com</string>
 				<string>https://edge-skype-com.s-0001.s-msedge.net</string>
-				<string>http://edge-skype-com.s-0001.s-msedge.net</string>
 				<string>https://graph.org</string>
-				<string>http://graph.org</string>
 				<string>https://kakao.com</string>
-				<string>http://kakao.com</string>
 				<string>https://kgslb.com</string>
-				<string>http://kgslb.com</string>
 				<string>https://kik.com</string>
-				<string>http://kik.com</string>
 				<string>https://max.ru</string>
-				<string>http://max.ru</string>
 				<string>https://olvid-attachment-chunks.s3.eu-west-3.amazonaws.com</string>
-				<string>http://olvid-attachment-chunks.s3.eu-west-3.amazonaws.com</string>
 				<string>https://olvid.io</string>
-				<string>http://olvid.io</string>
 				<string>https://quiz.directory</string>
-				<string>http://quiz.directory</string>
 				<string>https://signal.org</string>
-				<string>http://signal.org</string>
 				<string>https://skype-edf.akadns.net</string>
-				<string>http://skype-edf.akadns.net</string>
 				<string>https://skype.com</string>
-				<string>http://skype.com</string>
 				<string>https://skype.net</string>
-				<string>http://skype.net</string>
 				<string>https://skypeassets.com</string>
-				<string>http://skypeassets.com</string>
 				<string>https://skypeassets.net</string>
-				<string>http://skypeassets.net</string>
 				<string>https://skypedata.akadns.net</string>
-				<string>http://skypedata.akadns.net</string>
 				<string>https://slack-edge.com</string>
-				<string>http://slack-edge.com</string>
 				<string>https://slack-files.com</string>
-				<string>http://slack-files.com</string>
 				<string>https://slack-imgs.com</string>
-				<string>http://slack-imgs.com</string>
 				<string>https://slack.com</string>
-				<string>http://slack.com</string>
 				<string>https://slackb.com</string>
-				<string>http://slackb.com</string>
 				<string>https://t.me</string>
-				<string>http://t.me</string>
 				<string>https://tdesktop.com</string>
-				<string>http://tdesktop.com</string>
 				<string>https://telega.one</string>
-				<string>http://telega.one</string>
 				<string>https://telegra.ph</string>
-				<string>http://telegra.ph</string>
 				<string>https://telegram-cdn.org</string>
-				<string>http://telegram-cdn.org</string>
 				<string>https://telegram.dog</string>
-				<string>http://telegram.dog</string>
 				<string>https://telegram.me</string>
-				<string>http://telegram.me</string>
 				<string>https://telegram.org</string>
-				<string>http://telegram.org</string>
 				<string>https://telegram.space</string>
-				<string>http://telegram.space</string>
 				<string>https://telesco.pe</string>
-				<string>http://telesco.pe</string>
 				<string>https://tg.dev</string>
-				<string>http://tg.dev</string>
 				<string>https://tx.me</string>
-				<string>http://tx.me</string>
 				<string>https://usercontent.dev</string>
-				<string>http://usercontent.dev</string>
 				<string>https://viber.com</string>
-				<string>http://viber.com</string>
 				<string>https://wa.me</string>
-				<string>http://wa.me</string>
 				<string>https://wechat.com</string>
-				<string>http://wechat.com</string>
 				<string>https://weixin.qq.com</string>
-				<string>http://weixin.qq.com</string>
 				<string>https://weixin.qq.com.cn</string>
-				<string>http://weixin.qq.com.cn</string>
 				<string>https://weixinbridge.com</string>
-				<string>http://weixinbridge.com</string>
 				<string>https://whatsapp-plus.info</string>
-				<string>http://whatsapp-plus.info</string>
 				<string>https://whatsapp-plus.me</string>
-				<string>http://whatsapp-plus.me</string>
 				<string>https://whatsapp-plus.net</string>
-				<string>http://whatsapp-plus.net</string>
 				<string>https://whatsapp.cc</string>
-				<string>http://whatsapp.cc</string>
 				<string>https://whatsapp.com</string>
-				<string>http://whatsapp.com</string>
 				<string>https://whatsapp.info</string>
-				<string>http://whatsapp.info</string>
 				<string>https://whatsapp.net</string>
-				<string>http://whatsapp.net</string>
 				<string>https://whatsapp.org</string>
-				<string>http://whatsapp.org</string>
 				<string>https://whatsapp.tv</string>
-				<string>http://whatsapp.tv</string>
 				<string>https://whatsappbrand.com</string>
-				<string>http://whatsappbrand.com</string>
 				<string>https://whispersystems.org</string>
-				<string>http://whispersystems.org</string>
 				<string>https://wx.qq.com</string>
-				<string>http://wx.qq.com</string>
 			</array>
 		</dict>
 	</array>
