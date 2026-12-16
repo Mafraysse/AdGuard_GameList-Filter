@@ -14,6 +14,9 @@ Usage :
   ./check_urls.py            # vérifie et affiche la liste, ne modifie rien
   ./check_urls.py --apply    # vérifie, demande confirmation, supprime,
                              # puis régénère le .mobileconfig
+  ./check_urls.py --restore restore_candidates.txt [--apply]
+                             # re-teste des domaines retirés et réintègre ceux
+                             # qui existent encore
 Options : --workers N (défaut 50), --resolvers 1.1.1.1 9.9.9.9
 Aucune dépendance : Python 3 seul (macOS ou Linux).
 """
@@ -105,11 +108,50 @@ def remove_entries(dead_hosts):
     return len(raw_lines) - len(kept_raw), len(ag_lines) - len(kept_ag)
 
 
+def restore(candidates_file, a):
+    """Re-teste des domaines retirés et remet dans les listes ceux qui existent."""
+    present = {host_of(l) for l in RAW.read_text(encoding="utf-8").splitlines() if l.strip()}
+    entries, seen = [], set()
+    for l in Path(candidates_file).read_text(encoding="utf-8").splitlines():
+        if l.startswith("#"):
+            continue
+        e = l.split("\t")[0].strip().lower()
+        h = host_of(e)
+        if e and h and "." in h and h not in present and e not in seen:
+            seen.add(e); entries.append(e)
+    hosts = sorted({host_of(e) for e in entries})
+    print(f"🔎 {len(hosts)} domaines candidats à la réintégration…")
+    res = scan(hosts, a.resolvers, a.workers, "test")
+    alive = [e for e in entries if res[host_of(e)] == "alive"]
+    n_dead = sum(1 for h in hosts if res[h] == "dead")
+    n_unk = sum(1 for h in hosts if res[h] == "unknown")
+    report = HERE / f"restored_domains_{date.today().isoformat()}.txt"
+    report.write_text("\n".join(alive) + ("\n" if alive else ""), encoding="utf-8")
+    print(f"\n✅ {len(alive)} existent encore, ❌ {n_dead} inexistants, "
+          f"❔ {n_unk} sans réponse. Liste : {report.name}")
+    if not alive or not a.apply:
+        if alive:
+            print("Aucune modification. Relancez avec --apply pour les réintégrer.")
+        return
+    if not a.yes and input(f"\nRéintégrer ces {len(alive)} domaines ? [o/N] ").strip().lower() not in ("o", "oui", "y", "yes"):
+        print("Annulé, rien n'a été modifié.")
+        return
+    with RAW.open("a", encoding="utf-8") as f:
+        f.write("\n".join(alive) + "\n")
+    with ADGUARD.open("a", encoding="utf-8") as f:
+        f.write("\n".join(f"||{e}^" for e in alive if "/" not in e) + "\n")
+    print(f"➕ {len(alive)} domaines réintégrés dans {RAW.name} et {ADGUARD.name}.")
+    if GENERATOR.exists():
+        subprocess.run(["bash", str(GENERATOR)], check=False)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--apply", action="store_true",
-                    help="supprimer les domaines morts (après confirmation)")
+                    help="appliquer les changements (après confirmation)")
+    ap.add_argument("--restore", metavar="FICHIER",
+                    help="re-tester des domaines retirés et réintégrer ceux qui existent")
     ap.add_argument("--yes", action="store_true", help="ne pas demander de confirmation")
     ap.add_argument("--workers", type=int, default=50)
     ap.add_argument("--resolvers", nargs="+", default=["1.1.1.1", "9.9.9.9"])
@@ -120,6 +162,12 @@ def main():
         if query_rcode("example.com", server) != NOERROR:
             sys.exit(f"❌ Le résolveur {server} ne répond pas (UDP 53 bloqué ?). "
                      "Rien n'a été vérifié ni modifié.")
+        if query_rcode("domaine-inexistant-check-urls.invalid", server) != NXDOMAIN:
+            sys.exit(f"❌ Le résolveur {server} ne renvoie pas NXDOMAIN pour un domaine "
+                     "inexistant : réponses DNS non fiables. Rien n'a été modifié.")
+
+    if a.restore:
+        return restore(a.restore, a)
 
     entries = [l.strip() for l in RAW.read_text(encoding="utf-8").splitlines() if l.strip()]
     hosts = sorted({host_of(e) for e in entries if host_of(e)})

@@ -54,6 +54,14 @@ Le profil utilise le filtre natif Apple (`com.apple.webcontent-filter`) avec `De
 ./check_urls.sh --apply    # supprime après confirmation et régénère le .mobileconfig
 ```
 
+#### Réintégrer des domaines retirés à tort
+Le nettoyage du 28/03/2026 (ancien script wget) a retiré 6 430 domaines, dont des sites toujours actifs.
+`restore_candidates.txt` contient tous les domaines retirés au fil de l'historique git.
+```bash
+./check_urls.sh --restore restore_candidates.txt           # liste ceux qui existent encore
+./check_urls.sh --restore restore_candidates.txt --apply   # les réintègre et régénère le .mobileconfig
+```
+
 #### Générer le profil Apple
 ```bash
 ./generate_mobileconfig.sh
