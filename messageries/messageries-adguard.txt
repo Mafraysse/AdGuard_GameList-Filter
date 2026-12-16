@@ -1,8 +1,8 @@
 [Adblock Plus]
-! Title: AdGuard GameList Filter – Messageries
+! Title: School Web Filter – Messageries
 ! Description: Liste de blocage communautaire pour les messageries instantanées (WhatsApp, Telegram, Signal, Viber…).
 ! Version: 2026.12.16
-! Homepage: https://github.com/Mafraysse/AdGuard_GameList-Filter
+! Homepage: https://github.com/Mafraysse/School-Web-Filter
 ! Fichier généré par domains.py depuis messageries/domaines.txt : ne pas modifier à la main.
 
 ||comments.app^

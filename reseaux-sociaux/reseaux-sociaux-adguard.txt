@@ -1,8 +1,8 @@
 [Adblock Plus]
-! Title: AdGuard GameList Filter – Réseaux sociaux
+! Title: School Web Filter – Réseaux sociaux
 ! Description: Liste de blocage communautaire pour les réseaux sociaux (TikTok, Instagram, Facebook, X, Discord…).
 ! Version: 2026.12.16
-! Homepage: https://github.com/Mafraysse/AdGuard_GameList-Filter
+! Homepage: https://github.com/Mafraysse/School-Web-Filter
 ! Fichier généré par domains.py depuis reseaux-sociaux/domaines.txt : ne pas modifier à la main.
 
 ||4cdn.org^

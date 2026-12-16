@@ -29,8 +29,8 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 HERE = Path(__file__).resolve().parent
-HOMEPAGE = "https://github.com/Mafraysse/AdGuard_GameList-Filter"
-RAW_BASE = "https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/main"
+HOMEPAGE = "https://github.com/Mafraysse/School-Web-Filter"
+RAW_BASE = "https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main"
 
 
 @dataclass(frozen=True)
@@ -161,7 +161,7 @@ def render_adguard(cat, entries, path):
             version = m.group(1)
     header = [
         "[Adblock Plus]",
-        f"! Title: AdGuard GameList Filter – {cat.name}",
+        f"! Title: School Web Filter – {cat.name}",
         f"! Description: Liste de blocage communautaire pour les {cat.description}.",
         f"! Version: {version}",
         f"! Homepage: {HOMEPAGE}",

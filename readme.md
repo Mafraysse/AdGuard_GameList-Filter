@@ -1,4 +1,6 @@
-# AdGuard GameList Filter
+# School Web Filter
+
+**AdGuard and Mobileconfig (Apple)** — listes de blocage pour établissements scolaires : jeux, messageries, réseaux sociaux.
 
 ---
 
@@ -33,9 +35,9 @@ Ajouter comme liste de blocage personnalisée l'adresse de la ou des catégories
 
 | Catégorie | Adresse |
 |-----------|---------|
-| Jeux | `https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/main/jeux/jeux-adguard.txt` |
-| Messageries | `https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/main/messageries/messageries-adguard.txt` |
-| Réseaux sociaux | `https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/main/reseaux-sociaux/reseaux-sociaux-adguard.txt` |
+| Jeux | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/jeux/jeux-adguard.txt` |
+| Messageries | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/messageries/messageries-adguard.txt` |
+| Réseaux sociaux | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/reseaux-sociaux/reseaux-sociaux-adguard.txt` |
 
 > L'ancienne adresse (`AdGuard_games_streaming_social_list.txt` à la racine) reste disponible et à jour : c'est une copie de la liste **jeux**, conservée pour les abonnements existants.
 
@@ -131,9 +133,9 @@ Add the URL of the categories you want as a custom blocklist:
 
 | Category | URL |
 |----------|-----|
-| Games | `https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/main/jeux/jeux-adguard.txt` |
-| Messaging | `https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/main/messageries/messageries-adguard.txt` |
-| Social networks | `https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/main/reseaux-sociaux/reseaux-sociaux-adguard.txt` |
+| Games | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/jeux/jeux-adguard.txt` |
+| Messaging | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/messageries/messageries-adguard.txt` |
+| Social networks | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/reseaux-sociaux/reseaux-sociaux-adguard.txt` |
 
 > The former URL (`AdGuard_games_streaming_social_list.txt` at the root) is still available and kept up to date: it is a copy of the **games** list, kept for existing subscriptions.
 

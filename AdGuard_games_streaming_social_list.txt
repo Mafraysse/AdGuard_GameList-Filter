@@ -1,10 +1,10 @@
 [Adblock Plus]
-! Title: AdGuard GameList Filter – Jeux
+! Title: School Web Filter – Jeux
 ! Description: Liste de blocage communautaire pour les sites de jeux en ligne, de jeux web et les plateformes de jeux.
 ! Version: 2026.12.16
-! Homepage: https://github.com/Mafraysse/AdGuard_GameList-Filter
+! Homepage: https://github.com/Mafraysse/School-Web-Filter
 ! Fichier généré par domains.py depuis jeux/domaines.txt : ne pas modifier à la main.
-! Copie conservée pour les abonnements existants. Nouvelle adresse : https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/main/jeux/jeux-adguard.txt
+! Copie conservée pour les abonnements existants. Nouvelle adresse : https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/jeux/jeux-adguard.txt
 
 ||01-topsites.com^
 ||01jeux.net^
