@@ -1,6 +1,9 @@
 # School Web Filter
 
 **AdGuard and Mobileconfig (Apple)** — listes de blocage pour établissements scolaires : jeux, messageries, réseaux sociaux.
+Blocklists for schools: games, instant messaging, social networks.
+
+[🇫🇷 Français](#-français) · [🇬🇧 English](#-english)
 
 ---
 
@@ -8,89 +11,105 @@
 
 ### Description
 
-Listes de blocage pour **contrôler l'accès dans les établissements scolaires** (écoles, collèges, lycées) et les environnements d'entreprise, en particulier pour les établissements **sans MDM** souhaitant filtrer le web via AdGuard Home ou un profil de configuration Apple.
+Listes de blocage pour **contrôler l'accès au web dans les établissements scolaires** (écoles, collèges, lycées) et les entreprises, en particulier pour ceux qui n'ont **pas de MDM** et filtrent via AdGuard Home ou un profil de configuration Apple.
 
-Les listes sont réparties en trois catégories, utilisables séparément :
+Trois catégories, utilisables séparément ou ensemble :
 
-| Dossier | Contenu | Domaines |
-|---------|---------|----------|
-| [`jeux/`](jeux/) | Jeux en ligne, jeux flash, jeux navigateur, plateformes de jeux | ~4 800 |
+| Catégorie | Contenu | Domaines |
+|-----------|---------|----------|
+| [`jeux/`](jeux/) | Jeux en ligne, jeux navigateur, plateformes de jeux (Steam, EA, Blizzard, Roblox…) | ~4 800 |
 | [`messageries/`](messageries/) | Messageries instantanées (WhatsApp, Telegram, Signal, Viber, WeChat, Slack, Skype…) | ~50 |
 | [`reseaux-sociaux/`](reseaux-sociaux/) | Réseaux sociaux (TikTok, Instagram, Facebook, X, Snapchat, Discord, Pinterest, Twitch…) | ~970 |
 
-Chaque dossier contient :
+### Installation
 
-| Fichier | Description |
-|---------|-------------|
-| `domaines.txt` | Liste des domaines, un par ligne — **seule source à modifier** |
-| `<catégorie>-adguard.txt` | Liste au format AdGuard (`\|\|domaine^`) |
-| `<catégorie>-apple.mobileconfig` | Profil de configuration Apple pour iOS/iPadOS |
+#### AdGuard Home / AdGuard
 
-> Les listes AdGuard et les profils Apple sont **générés** depuis `domaines.txt` par `domains.py`. Ne les modifiez pas à la main : utilisez les scripts ci-dessous, ou éditez `domaines.txt` puis lancez `./domains.py build`.
+Dans AdGuard Home : **Filtres → Listes de blocage DNS → Ajouter une liste de blocage → Ajouter une liste personnalisée**, puis collez l'adresse de chaque catégorie voulue. Les listes se mettent à jour automatiquement.
 
-### Utilisation
-
-#### AdGuard / AdGuard Home
-Ajouter comme liste de blocage personnalisée l'adresse de la ou des catégories voulues :
-
-| Catégorie | Adresse |
-|-----------|---------|
+| Catégorie | Adresse d'abonnement |
+|-----------|----------------------|
 | Jeux | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/jeux/jeux-adguard.txt` |
 | Messageries | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/messageries/messageries-adguard.txt` |
 | Réseaux sociaux | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/reseaux-sociaux/reseaux-sociaux-adguard.txt` |
 
-> L'ancienne adresse (`AdGuard_games_streaming_social_list.txt` à la racine) reste disponible et à jour : c'est une copie de la liste **jeux**, conservée pour les abonnements existants.
+Chaque règle bloque le domaine **et tous ses sous-domaines** (`||exemple.com^`). Quelques entrées de la liste jeux visent une page précise (`nick.com/games`) : elles fonctionnent dans les applications AdGuard, mais AdGuard Home, qui filtre au niveau DNS, les ignore.
 
-#### Apple (iOS / iPadOS)
-Installer le fichier `<catégorie>-apple.mobileconfig` voulu sur l'appareil.
-Les profils utilisent le filtre natif Apple (`com.apple.webcontent-filter`) avec `DenyListURLs`.
-> Compatible appareils non supervisés (iOS 16+).
+> **Ancienne adresse :** `AdGuard_games_streaming_social_list.txt`, à la racine du dépôt, reste disponible et à jour. C'est une copie de la liste **jeux**, conservée pour les abonnements existants. Pour un nouvel abonnement, utilisez l'adresse ci-dessus.
 
-### Scripts de maintenance
+#### Apple (iPhone / iPad)
 
-Catégories : `jeux`, `messageries`, `reseaux-sociaux`.
+| Catégorie | Profil |
+|-----------|--------|
+| Jeux | [`jeux/jeux-apple.mobileconfig`](jeux/jeux-apple.mobileconfig) |
+| Messageries | [`messageries/messageries-apple.mobileconfig`](messageries/messageries-apple.mobileconfig) |
+| Réseaux sociaux | [`reseaux-sociaux/reseaux-sociaux-apple.mobileconfig`](reseaux-sociaux/reseaux-sociaux-apple.mobileconfig) |
 
-| Script | Description |
-|--------|-------------|
-| `domains.py` | Générateur unique : normalise les fichiers `domaines.txt` (minuscules, tri, doublons, validation), puis génère les listes AdGuard et les profils Apple. Sous-commandes `build`, `check`, `add`, `remove` (correspondance exacte : retirer `games.fr` ne touche pas `1001games.fr`). |
-| `check_urls.py` | Repère les domaines qui n'existent plus dans le DNS (NXDOMAIN sur deux résolveurs publics, contre-vérifié), sans rien modifier par défaut. Avec `--apply` : suppression après confirmation, puis régénération des listes. |
+1. Téléchargez le fichier (bouton « Download raw file » sur GitHub) et transférez-le sur l'appareil : AirDrop, courriel ou app Fichiers.
+2. Ouvrez-le, puis allez dans **Réglages → Profil téléchargé → Installer**.
 
-Les domaines saisis sont normalisés automatiquement : `https://www.Site.com/` devient `www.site.com`, `||site.com^` devient `site.com`, les domaines accentués sont convertis en punycode. Les entrées invalides (espaces, `?`, `#`…) sont refusées.
+Les profils utilisent le filtre web intégré d'Apple (`com.apple.webcontent-filter`, clé `DenyListURLs`) :
 
-#### Ajouter des domaines
+- **iOS / iPadOS 16 ou plus récent** : installables sur des appareils **non supervisés**. Avant iOS 16, ce type de profil exige un appareil supervisé.
+- Les trois profils peuvent être installés **ensemble** sur le même appareil.
+- Contrairement à AdGuard, un profil ne se met pas à jour tout seul : réinstallez-le pour appliquer une nouvelle version. Il remplace alors l'ancien.
+
+> ⚠️ **Limite Apple :** la [documentation d'Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommande de ne pas dépasser **500 adresses** dans `DenyListURLs`. Le profil messageries respecte cette limite, mais les profils jeux (~9 700 adresses) et réseaux sociaux (~1 900) la dépassent largement, car chaque domaine y figure en `https://` et en `http://`. Apple ne précise pas ce qui se passe au-delà : testez le blocage sur un appareil avant tout déploiement. Pour une couverture complète, préférez AdGuard Home.
+
+### Organisation du dépôt
+
+```text
+jeux/                 messageries/          reseaux-sociaux/
+├── domaines.txt      ├── domaines.txt      ├── domaines.txt          ← source, seul fichier à modifier
+├── jeux-adguard.txt  ├── messageries-…     ├── reseaux-sociaux-…     ← générés
+└── jeux-apple.…      └── …                 └── …
+domains.py            ← générateur et gestion des domaines
+check_urls.py         ← détection des domaines qui n'existent plus
+```
+
+Les listes AdGuard et les profils Apple sont **générés** depuis `domaines.txt`. Ne les modifiez pas à la main : utilisez `domains.py`.
+
+### Maintenance
+
+Prérequis : Python 3, sans aucune dépendance (macOS ou Linux). Catégories : `jeux`, `messageries`, `reseaux-sociaux`.
+
+#### Ajouter ou supprimer des domaines
 ```bash
-./domains.py add jeux                          # collez les domaines (un par ligne), puis Ctrl+D
+./domains.py add jeux                             # collez les domaines (un par ligne), puis Ctrl+D
 ./domains.py add messageries site1.com site2.fr   # ou directement en arguments
+./domains.py remove reseaux-sociaux site1.com     # ou sans domaine pour une saisie interactive
 ```
-
-#### Supprimer des domaines
-```bash
-./domains.py remove reseaux-sociaux site1.com   # ou sans domaine pour une saisie interactive
-```
-Si le domaine n'est pas trouvé, le script affiche les entrées proches (sous-domaines, chemins) sans les supprimer.
+- Les saisies sont normalisées : `https://www.Site.com/` devient `www.site.com`, `||site.com^` devient `site.com`, les domaines accentués passent en punycode. Les entrées invalides (espaces, `?`, `#`…) sont refusées.
+- La comparaison est exacte : retirer `games.fr` ne touche pas `1001games.fr`. Si un domaine est introuvable, le script affiche les entrées proches sans les supprimer.
+- Les fichiers générés de la catégorie sont mis à jour automatiquement.
 
 #### Régénérer ou vérifier les listes
 ```bash
-./domains.py build            # toutes les catégories, après une modification manuelle de domaines.txt
+./domains.py build            # toutes les catégories (après une modification manuelle de domaines.txt)
 ./domains.py build jeux       # une seule catégorie
-./domains.py check            # vérifie que tout est à jour, ne modifie rien (code 1 sinon)
+./domains.py check            # vérifie que tout est à jour, sans rien modifier (code 1 sinon)
 ```
 
-#### Vérifier les URLs
+#### Retirer les domaines qui n'existent plus
+`check_urls.py` interroge directement deux résolveurs DNS publics. Il ne considère un domaine comme mort que s'il est inexistant (NXDOMAIN) sur les deux résolveurs, et ce lors de deux passages. Par défaut, il ne modifie rien.
 ```bash
-./check_urls.py                         # toutes les catégories, liste les domaines inexistants, ne modifie rien
-./check_urls.py --categorie jeux        # une seule catégorie
-./check_urls.py --apply                 # supprime après confirmation et régénère les listes
+./check_urls.py                               # toutes les catégories : affiche les domaines inexistants
+./check_urls.py --categorie jeux              # une seule catégorie
+./check_urls.py --apply                       # supprime après confirmation et régénère les listes
 ./check_urls.py --resolvers 1.1.1.1 8.8.8.8   # si un résolveur par défaut est injoignable
 ```
+Par sécurité, si plus de 15 % des domaines paraissent inexistants, la suppression est bloquée : le DNS est probablement filtré.
 
 #### Réintégrer des domaines retirés à tort
-Le nettoyage du 28/03/2026 (ancien script wget) a retiré environ 6 500 domaines de la liste jeux, dont des sites toujours actifs.
-`jeux/restore_candidates.txt` contient tous les domaines retirés au fil de l'historique git.
+En mars 2026, l'ancien script de vérification, basé sur wget, a retiré environ 6 500 domaines de la liste jeux, dont des sites toujours actifs. `jeux/restore_candidates.txt` recense les domaines retirés au fil de l'historique git.
 ```bash
-./check_urls.py --restore jeux/restore_candidates.txt           # liste ceux qui existent encore
+./check_urls.py --restore jeux/restore_candidates.txt           # affiche ceux qui existent encore
 ./check_urls.py --restore jeux/restore_candidates.txt --apply   # les réintègre et régénère les listes
 ```
+
+### Contribuer
+
+Pour proposer un ajout ou un retrait, ouvrez une issue, ou une pull request qui modifie uniquement le fichier `domaines.txt` de la catégorie concernée, puis lancez `./domains.py build` et `./domains.py check`.
 
 ### Sources
 
@@ -106,83 +125,105 @@ Le nettoyage du 28/03/2026 (ancien script wget) a retiré environ 6 500 domaines
 
 ### Description
 
-Blocklists designed to **control access in school environments** (primary, secondary, and high schools) and corporate networks, especially for institutions **without MDM** looking to filter web access via AdGuard Home or an Apple configuration profile.
+Blocklists to **control web access in schools** (primary, secondary and high schools) and companies, especially for those **without MDM** that filter with AdGuard Home or an Apple configuration profile.
 
-The lists are split into three categories that can be used independently:
+Three categories, usable separately or together (folder names are in French):
 
-| Folder | Content | Domains |
-|--------|---------|---------|
-| [`jeux/`](jeux/) | Online games, flash games, browser games, gaming platforms | ~4,800 |
-| [`messageries/`](messageries/) | Instant messaging (WhatsApp, Telegram, Signal, Viber, WeChat, Slack, Skype…) | ~50 |
-| [`reseaux-sociaux/`](reseaux-sociaux/) | Social networks (TikTok, Instagram, Facebook, X, Snapchat, Discord, Pinterest, Twitch…) | ~970 |
+| Category | Content | Domains |
+|----------|---------|---------|
+| [`jeux/`](jeux/) (games) | Online games, browser games, gaming platforms (Steam, EA, Blizzard, Roblox…) | ~4,800 |
+| [`messageries/`](messageries/) (messaging) | Instant messaging (WhatsApp, Telegram, Signal, Viber, WeChat, Slack, Skype…) | ~50 |
+| [`reseaux-sociaux/`](reseaux-sociaux/) (social networks) | Social networks (TikTok, Instagram, Facebook, X, Snapchat, Discord, Pinterest, Twitch…) | ~970 |
 
-Each folder contains:
+### Installation
 
-| File | Description |
-|------|-------------|
-| `domaines.txt` | Domain list, one per line — **the only file to edit** |
-| `<category>-adguard.txt` | AdGuard-format list (`\|\|domain^`) |
-| `<category>-apple.mobileconfig` | Apple configuration profile for iOS/iPadOS |
+#### AdGuard Home / AdGuard
 
-> AdGuard lists and Apple profiles are **generated** from `domaines.txt` by `domains.py`. Do not edit them by hand: use the scripts below, or edit `domaines.txt` and run `./domains.py build`.
+In AdGuard Home: **Filters → DNS blocklists → Add blocklist → Add a custom list**, then paste the URL of each category you want. Lists update automatically.
 
-### Usage
-
-#### AdGuard / AdGuard Home
-Add the URL of the categories you want as a custom blocklist:
-
-| Category | URL |
-|----------|-----|
+| Category | Subscription URL |
+|----------|------------------|
 | Games | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/jeux/jeux-adguard.txt` |
 | Messaging | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/messageries/messageries-adguard.txt` |
 | Social networks | `https://raw.githubusercontent.com/Mafraysse/School-Web-Filter/main/reseaux-sociaux/reseaux-sociaux-adguard.txt` |
 
-> The former URL (`AdGuard_games_streaming_social_list.txt` at the root) is still available and kept up to date: it is a copy of the **games** list, kept for existing subscriptions.
+Each rule blocks the domain **and all its subdomains** (`||example.com^`). A few entries in the games list target a specific page (`nick.com/games`): they work in AdGuard apps, but AdGuard Home ignores them because it filters at the DNS level.
 
-#### Apple (iOS / iPadOS)
-Install the desired `<category>-apple.mobileconfig` file on the device.
-The profiles use the native Apple web content filter (`com.apple.webcontent-filter`) with `DenyListURLs`.
-> Compatible with unsupervised devices (iOS 16+).
+> **Former URL:** `AdGuard_games_streaming_social_list.txt`, at the repository root, is still available and kept up to date. It is a copy of the **games** list, kept for existing subscriptions. For new subscriptions, use the URL above.
 
-### Maintenance Scripts
+#### Apple (iPhone / iPad)
 
-Categories: `jeux` (games), `messageries` (messaging), `reseaux-sociaux` (social networks).
+| Category | Profile |
+|----------|---------|
+| Games | [`jeux/jeux-apple.mobileconfig`](jeux/jeux-apple.mobileconfig) |
+| Messaging | [`messageries/messageries-apple.mobileconfig`](messageries/messageries-apple.mobileconfig) |
+| Social networks | [`reseaux-sociaux/reseaux-sociaux-apple.mobileconfig`](reseaux-sociaux/reseaux-sociaux-apple.mobileconfig) |
 
-| Script | Description |
-|--------|-------------|
-| `domains.py` | Single generator: normalizes the `domaines.txt` files (lowercase, sorted, deduplicated, validated), then builds the AdGuard lists and Apple profiles. Subcommands `build`, `check`, `add`, `remove` (exact match: removing `games.fr` never touches `1001games.fr`). |
-| `check_urls.py` | Finds domains that no longer exist in DNS (NXDOMAIN on two public resolvers, double-checked); read-only by default. `--apply` removes them after confirmation and rebuilds the lists. |
+1. Download the file (GitHub's "Download raw file" button) and send it to the device by AirDrop, email or the Files app.
+2. Open it, then go to **Settings → Profile Downloaded → Install**.
 
-#### Add domains
+The profiles use Apple's built-in web content filter (`com.apple.webcontent-filter`, `DenyListURLs` key):
+
+- **iOS / iPadOS 16 or later**: can be installed on **unsupervised** devices. Before iOS 16, this profile type requires a supervised device.
+- All three profiles can be installed **together** on the same device.
+- Unlike AdGuard lists, a profile does not update itself: reinstall it to apply a new version. The new version replaces the old one.
+
+> ⚠️ **Apple limit:** [Apple's documentation](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommends no more than **500 URLs** in `DenyListURLs`. The messaging profile is within this limit, but the games (~9,700 URLs) and social networks (~1,900) profiles exceed it by far, because each domain is listed with both `https://` and `http://`. Apple does not say what happens beyond the limit: test blocking on a device before deploying. For full coverage, use AdGuard Home instead.
+
+### Repository layout
+
+```text
+jeux/                 messageries/          reseaux-sociaux/
+├── domaines.txt      ├── domaines.txt      ├── domaines.txt          ← source, the only file to edit
+├── jeux-adguard.txt  ├── messageries-…     ├── reseaux-sociaux-…     ← generated
+└── jeux-apple.…      └── …                 └── …
+domains.py            ← generator and domain management
+check_urls.py         ← finds domains that no longer exist
+```
+
+The AdGuard lists and Apple profiles are **generated** from `domaines.txt`. Do not edit them by hand: use `domains.py`.
+
+### Maintenance
+
+Requirements: Python 3, no dependencies (macOS or Linux). Categories: `jeux`, `messageries`, `reseaux-sociaux`.
+
+#### Add or remove domains
 ```bash
 ./domains.py add jeux                             # paste domains (one per line), then Ctrl+D
 ./domains.py add messageries site1.com site2.fr   # or pass them as arguments
+./domains.py remove reseaux-sociaux site1.com     # or no domain for interactive input
 ```
-
-#### Remove domains
-```bash
-./domains.py remove reseaux-sociaux site1.com   # or no domain for interactive input
-```
+- Input is normalized: `https://www.Site.com/` becomes `www.site.com`, `||site.com^` becomes `site.com`, accented domains are converted to punycode. Invalid entries (spaces, `?`, `#`…) are rejected.
+- Matching is exact: removing `games.fr` never touches `1001games.fr`. If a domain is not found, the script lists close entries without removing them.
+- The category's generated files are updated automatically.
 
 #### Rebuild or check the lists
 ```bash
-./domains.py build            # all categories, after editing domaines.txt by hand
+./domains.py build            # all categories (after editing domaines.txt by hand)
 ./domains.py build jeux       # a single category
 ./domains.py check            # checks everything is up to date, changes nothing (exit 1 otherwise)
 ```
 
-#### Check URLs
+#### Remove domains that no longer exist
+`check_urls.py` queries two public DNS resolvers directly. A domain counts as dead only if both resolvers report it as non-existent (NXDOMAIN), on two separate passes. By default it changes nothing.
 ```bash
-./check_urls.py                     # all categories, lists non-existent domains, changes nothing
-./check_urls.py --categorie jeux    # a single category
-./check_urls.py --apply             # removes them after confirmation, rebuilds the lists
+./check_urls.py                               # all categories: lists non-existent domains
+./check_urls.py --categorie jeux              # a single category
+./check_urls.py --apply                       # removes them after confirmation and rebuilds the lists
+./check_urls.py --resolvers 1.1.1.1 8.8.8.8   # if a default resolver is unreachable
 ```
+As a safeguard, removal is blocked if more than 15% of domains look non-existent, since DNS is then probably being filtered.
 
 #### Restore wrongly removed domains
+In March 2026, the old wget-based check script removed about 6,500 domains from the games list, including sites that were still active. `jeux/restore_candidates.txt` lists the domains removed over the git history.
 ```bash
 ./check_urls.py --restore jeux/restore_candidates.txt           # lists those that still exist
 ./check_urls.py --restore jeux/restore_candidates.txt --apply   # restores them and rebuilds the lists
 ```
+
+### Contributing
+
+To suggest adding or removing a domain, open an issue, or a pull request that only changes the relevant category's `domaines.txt`, then run `./domains.py build` and `./domains.py check`.
 
 ### Credits
 
