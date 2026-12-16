@@ -1,5 +1,5 @@
 # Domaines retirés des listes au fil de l'historique git (domaine<TAB>commit<TAB>date)
-# À re-tester avec : ./check_urls.sh --restore restore_candidates.txt
+# À re-tester avec : ./check_urls.py --restore jeux/restore_candidates.txt
 007arcadegames.com	9e2896b	2026-03-28
 01-jeux-gratuit.com	9e2896b	2026-03-28
 100-jeux-gratuits.fr	9e2896b	2026-03-28
@@ -1250,6 +1250,7 @@ eatmygame.com	9e2896b	2026-03-28
 eatmygames.com	9e2896b	2026-03-28
 ebasket.free.fr	9e2896b	2026-03-28
 ebaumsworld.com	9e2896b	2026-03-28
+ebgames.com	9e2896b	2026-03-28
 ebog.com	9e2896b	2026-03-28
 ecbarre2.net	9e2896b	2026-03-28
 ece4co.vis.ne.jp	9e2896b	2026-03-28
@@ -1973,6 +1974,7 @@ gamekit.org	9e2896b	2026-03-28
 gamekrunch.com	9e2896b	2026-03-28
 gamekult.2xmoinscher.com	9e2896b	2026-03-28
 gameland.com	9e2896b	2026-03-28
+gamelinks.com	9e2896b	2026-03-28
 gamelists.net	9e2896b	2026-03-28
 gamelog.nl	9e2896b	2026-03-28
 gamelola.com	9e2896b	2026-03-28
@@ -2021,6 +2023,7 @@ gamer-flash.com	9e2896b	2026-03-28
 gamer-grip.com	9e2896b	2026-03-28
 gamer-tube.fr	9e2896b	2026-03-28
 gamer-uk.co.uk	9e2896b	2026-03-28
+gamer.com	9e2896b	2026-03-28
 gamerbullet.com	9e2896b	2026-03-28
 gamercards.exophase.com	9e2896b	2026-03-28
 gamerco.com	9e2896b	2026-03-28
@@ -2096,6 +2099,7 @@ games.co.id	9e2896b	2026-03-28
 games.cosmopolitan.com	9e2896b	2026-03-28
 games.crossmap.com	9e2896b	2026-03-28
 games.ctp-design.net	9e2896b	2026-03-28
+games.de	9e2896b	2026-03-28
 games.deerbeards.com	9e2896b	2026-03-28
 games.demonicious.com	9e2896b	2026-03-28
 games.download3000.com	9e2896b	2026-03-28
@@ -2107,6 +2111,7 @@ games.excite.com	9e2896b	2026-03-28
 games.express.co.uk	9e2896b	2026-03-28
 games.federal.ro	9e2896b	2026-03-28
 games.filestube.com	9e2896b	2026-03-28
+games.fr	9e2896b	2026-03-28
 games.frogcast.com	9e2896b	2026-03-28
 games.frontier.com	9e2896b	2026-03-28
 games.gr	9e2896b	2026-03-28
@@ -2175,6 +2180,7 @@ games113.com	9e2896b	2026-03-28
 games114.com	9e2896b	2026-03-28
 games120.com	9e2896b	2026-03-28
 games1210.com	9e2896b	2026-03-28
+games123.com	9e2896b	2026-03-28
 games124.com	9e2896b	2026-03-28
 games126.com	9e2896b	2026-03-28
 games128.com	9e2896b	2026-03-28
@@ -2208,6 +2214,7 @@ games22.com	9e2896b	2026-03-28
 games223.com	9e2896b	2026-03-28
 games23.com	9e2896b	2026-03-28
 games232.com	9e2896b	2026-03-28
+games24.com	9e2896b	2026-03-28
 games241.com	9e2896b	2026-03-28
 games2424.com	9e2896b	2026-03-28
 games250.com	9e2896b	2026-03-28
@@ -2290,9 +2297,11 @@ games828.com	9e2896b	2026-03-28
 games83.com	9e2896b	2026-03-28
 games838.com	9e2896b	2026-03-28
 games84.com	9e2896b	2026-03-28
+games888.com	9e2896b	2026-03-28
 games90.com	9e2896b	2026-03-28
 games909.com	9e2896b	2026-03-28
 games91.com	9e2896b	2026-03-28
+games911.com	9e2896b	2026-03-28
 games917.com	9e2896b	2026-03-28
 games93.com	9e2896b	2026-03-28
 games95.com	9e2896b	2026-03-28
@@ -2460,6 +2469,7 @@ gameworker.de	9e2896b	2026-03-28
 gamexminecraft.sitew.com	9e2896b	2026-03-28
 gameyeeeah.com	9e2896b	2026-03-28
 gamez-vault.com	9e2896b	2026-03-28
+gamez.com	9e2896b	2026-03-28
 gamez.com.tw	9e2896b	2026-03-28
 gamez.sk	9e2896b	2026-03-28
 gamez100.com	9e2896b	2026-03-28
@@ -2571,6 +2581,7 @@ girlsense.com	9e2896b	2026-03-28
 girlsgametoo.com	9e2896b	2026-03-28
 girlybox.com	9e2896b	2026-03-28
 giveuprobot.info	9e2896b	2026-03-28
+gjeux.com	9e2896b	2026-03-28
 gkjouer.com	9e2896b	2026-03-28
 gladiateurs2.fr	9e2896b	2026-03-28
 gladiatorium.com	9e2896b	2026-03-28
@@ -2863,6 +2874,7 @@ imperiarp.org	9e2896b	2026-03-28
 imperiojuegos.net	9e2896b	2026-03-28
 impossiblequizunblocked.com	9e2896b	2026-03-28
 imz-gaming.com	9e2896b	2026-03-28
+in.com	9e2896b	2026-03-28
 in.metamx.com	9e2896b	2026-03-28
 incajuegos.com	9e2896b	2026-03-28
 incgamers.com	9e2896b	2026-03-28
@@ -2981,6 +2993,8 @@ jeu-uvme.com	9e2896b	2026-03-28
 jeu-video.tv	9e2896b	2026-03-28
 jeu.bestiaire.org	9e2896b	2026-03-28
 jeu.bouyguestelecom.fr	9e2896b	2026-03-28
+jeu.co	9e2896b	2026-03-28
+jeu.com	9e2896b	2026-03-28
 jeu.europe-echecs.com	9e2896b	2026-03-28
 jeu.info	9e2896b	2026-03-28
 jeu.jeanlepine.com	9e2896b	2026-03-28
@@ -3464,6 +3478,7 @@ jostykeros.blogspot.com	9e2896b	2026-03-28
 jottonia.no	9e2896b	2026-03-28
 joueclub.fr	9e2896b	2026-03-28
 jouer-gratuit.net	9e2896b	2026-03-28
+jouer.fr	9e2896b	2026-03-28
 joueramario.com	9e2896b	2026-03-28
 joueraubillard.com	9e2896b	2026-03-28
 jouerauboulot.com	9e2896b	2026-03-28
@@ -3539,6 +3554,7 @@ juegos.hey.es	9e2896b	2026-03-28
 juegos.hispavista.com	9e2896b	2026-03-28
 juegos.kroaton.net	9e2896b	2026-03-28
 juegos.larompe.com.ar	9e2896b	2026-03-28
+juegos.org	9e2896b	2026-03-28
 juegos.ozu.es	9e2896b	2026-03-28
 juegos.paraguay.com	9e2896b	2026-03-28
 juegos.ranito.com	9e2896b	2026-03-28
@@ -3625,6 +3641,7 @@ juegosfull.com	9e2896b	2026-03-28
 juegosfun.com	9e2896b	2026-03-28
 juegosgo.com	9e2896b	2026-03-28
 juegosgratis.bz	9e2896b	2026-03-28
+juegosgratis.com	9e2896b	2026-03-28
 juegosgratis.in	9e2896b	2026-03-28
 juegosgratis.tv	9e2896b	2026-03-28
 juegosgratis24.com	9e2896b	2026-03-28
@@ -3726,6 +3743,7 @@ jugandojuegos.com	9e2896b	2026-03-28
 jugandonline.net	9e2896b	2026-03-28
 jugar-gratis.net	9e2896b	2026-03-28
 jugar-juegos.net	9e2896b	2026-03-28
+jugar.com	9e2896b	2026-03-28
 jugar.net	9e2896b	2026-03-28
 jugar.ya.com	9e2896b	2026-03-28
 jugarchicas.com	9e2896b	2026-03-28
@@ -4173,6 +4191,7 @@ megaxogos.com	9e2896b	2026-03-28
 meh.altervista.org	9e2896b	2026-03-28
 meilleurjeu.com	9e2896b	2026-03-28
 meilleursjeux.com	9e2896b	2026-03-28
+meilleursjeux.net	9e2896b	2026-03-28
 meilleursjeuxgratuits.com	9e2896b	2026-03-28
 meinespiele.net	9e2896b	2026-03-28
 melafo.com	9e2896b	2026-03-28
@@ -4219,6 +4238,7 @@ mindcomet.net	9e2896b	2026-03-28
 mindjolt.com	9e2896b	2026-03-28
 mine-france.fr	9e2896b	2026-03-28
 minecraft.funetvitriol.fr	9e2896b	2026-03-28
+minecraft.net	9e2896b	2026-03-28
 minecraftgames2.com	9e2896b	2026-03-28
 minecrafthelp.net	9e2896b	2026-03-28
 minesweeper.de	9e2896b	2026-03-28
@@ -4520,6 +4540,7 @@ nuspelen.nl	9e2896b	2026-03-28
 nutsy.net	9e2896b	2026-03-28
 nweworld.com	9e2896b	2026-03-28
 ny-mafia.com	9e2896b	2026-03-28
+nzone.com	9e2896b	2026-03-28
 o-jeux.fr	9e2896b	2026-03-28
 oasisbefruit.com	9e2896b	2026-03-28
 oasisforfun.com	9e2896b	2026-03-28
@@ -4535,6 +4556,7 @@ ogame-center.ovh.org	9e2896b	2026-03-28
 ogame.com.br	9e2896b	2026-03-28
 ogame118.de	9e2896b	2026-03-28
 ogameita.it	9e2896b	2026-03-28
+ogames.com	9e2896b	2026-03-28
 ogametut.free.fr	9e2896b	2026-03-28
 ogarplay.com	9e2896b	2026-03-28
 ogijeux.fr	9e2896b	2026-03-28
@@ -4737,6 +4759,7 @@ overclic.com	9e2896b	2026-03-28
 overlordslegacy.com	9e2896b	2026-03-28
 oxigames.com	9e2896b	2026-03-28
 oynayalim.net	9e2896b	2026-03-28
+oyun.com	9e2896b	2026-03-28
 oyun.frmtr.com	9e2896b	2026-03-28
 oyun111.com	9e2896b	2026-03-28
 oyunabisi.com	9e2896b	2026-03-28
@@ -5096,6 +5119,7 @@ puzzlegamesaddict.com	9e2896b	2026-03-28
 puzzlegamesclub.com	9e2896b	2026-03-28
 puzzlenest.com	9e2896b	2026-03-28
 puzzles-fr.com	9e2896b	2026-03-28
+puzzles.com	9e2896b	2026-03-28
 puzzles.com.br	9e2896b	2026-03-28
 pyre.gg	9e2896b	2026-03-28
 qbgames.com	9e2896b	2026-03-28
@@ -5129,6 +5153,7 @@ racerarcade.com	9e2896b	2026-03-28
 racesimulations.com	9e2896b	2026-03-28
 racing-games.us	9e2896b	2026-03-28
 racingamesworld.com	9e2896b	2026-03-28
+racinggames.biz	9e2896b	2026-03-28
 racinggames60.com	9e2896b	2026-03-28
 racinghits.com	9e2896b	2026-03-28
 raececonquest.com	9e2896b	2026-03-28
@@ -5162,6 +5187,8 @@ rawglo.com	9e2896b	2026-03-28
 rayman-fanpage.de	9e2896b	2026-03-28
 razoric.com	9e2896b	2026-03-28
 rbxcdn.com	9e2896b	2026-03-28
+rcade.com	9e2896b	2026-03-28
+rcade.net	9e2896b	2026-03-28
 rcimaginations.net	9e2896b	2026-03-28
 realapex.com	9e2896b	2026-03-28
 realarcade.com	9e2896b	2026-03-28
@@ -5242,6 +5269,7 @@ royalcactus.com	9e2896b	2026-03-28
 royaume-ambre.heavenforum.com	9e2896b	2026-03-28
 rpg-legends.com	9e2896b	2026-03-28
 rpg.kemixx.net	9e2896b	2026-03-28
+rpg.su	9e2896b	2026-03-28
 rpgaceltia.conceptbb.com	9e2896b	2026-03-28
 rpgame.clanfree.net	9e2896b	2026-03-28
 rpgamer.com	9e2896b	2026-03-28
@@ -5553,8 +5581,10 @@ speedgamez.com	9e2896b	2026-03-28
 speedgeezers.net	9e2896b	2026-03-28
 speedydragon.de	9e2896b	2026-03-28
 speedygames.com	9e2896b	2026-03-28
+speel.nl	9e2896b	2026-03-28
 speeleiland.nl	9e2896b	2026-03-28
 speksnk.org	9e2896b	2026-03-28
+spelen.nl	9e2896b	2026-03-28
 spelle.nl	9e2896b	2026-03-28
 spelstaat.nl	9e2896b	2026-03-28
 spheresmux.net	9e2896b	2026-03-28
@@ -5602,6 +5632,7 @@ spotflashgames.com	9e2896b	2026-03-28
 spotilocal.com	9e2896b	2026-03-28
 sprintergame.org	9e2896b	2026-03-28
 sprinterunblocked.com	9e2896b	2026-03-28
+spritgames.com	9e2896b	2026-03-28
 sqexm.com	9e2896b	2026-03-28
 squall-club.net	9e2896b	2026-03-28
 ssf2unblocked.com	9e2896b	2026-03-28
@@ -5612,6 +5643,7 @@ stadiumarcadium.net	9e2896b	2026-03-28
 star-wars-univers.xooit.com	9e2896b	2026-03-28
 starbase34.netfirms.com	9e2896b	2026-03-28
 starbaseavalon.com	9e2896b	2026-03-28
+stargames.com	9e2896b	2026-03-28
 stargamesrethel.com	9e2896b	2026-03-28
 stargate-basements.com	9e2896b	2026-03-28
 stargate-project.net	9e2896b	2026-03-28
@@ -5679,6 +5711,7 @@ supergiochi.com	9e2896b	2026-03-28
 superhry.com	9e2896b	2026-03-28
 superjuegos.net	9e2896b	2026-03-28
 superjugon.com	9e2896b	2026-03-28
+supermario.com	9e2896b	2026-03-28
 supermariogames.ws	9e2896b	2026-03-28
 supermarioonline.net	9e2896b	2026-03-28
 superscape.com	9e2896b	2026-03-28
@@ -5779,6 +5812,7 @@ tetrisunblocked.com	9e2896b	2026-03-28
 tf1games.fr	9e2896b	2026-03-28
 tfou.com	9e2896b	2026-03-28
 tfou.fr	9e2896b	2026-03-28
+tgames.com	9e2896b	2026-03-28
 tgsnt.com	9e2896b	2026-03-28
 thatvideogamesite.com	9e2896b	2026-03-28
 the-games-hub.com	9e2896b	2026-03-28
@@ -5994,6 +6028,7 @@ twrgames.com	9e2896b	2026-03-28
 tycoongames.net	9e2896b	2026-03-28
 u2flashgame.com	9e2896b	2026-03-28
 u77games.com	9e2896b	2026-03-28
+ubagames.com	9e2896b	2026-03-28
 ubala.com	9e2896b	2026-03-28
 uberarcade.com	9e2896b	2026-03-28
 uberscore.com	9e2896b	2026-03-28

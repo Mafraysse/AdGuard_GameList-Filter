@@ -3,15 +3,15 @@
 <plist version="1.0">
 <dict>
 	<key>PayloadDisplayName</key>
-	<string>Games, Streaming &amp; Social Filter</string>
+	<string>Filtre web – Jeux</string>
 	<key>PayloadDescription</key>
-	<string>Bloque les sites de jeux vidéo, de streaming et les réseaux sociaux</string>
+	<string>Bloque 4838 domaines : sites de jeux en ligne, de jeux web et les plateformes de jeux.</string>
 	<key>PayloadIdentifier</key>
 	<string>com.gamestreamingsocial.webcontentfilter</string>
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>B549F4B5-B945-4D8D-9896-6CA35C0EC09A</string>
+	<string>0CF4EAE0-C483-56DC-B6FF-B5C3737448E5</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 	<key>PayloadContent</key>
@@ -22,43 +22,19 @@
 			<key>PayloadIdentifier</key>
 			<string>com.gamestreamingsocial.webcontentfilter.filter</string>
 			<key>PayloadUUID</key>
-			<string>5C06EB49-4F68-4F68-9A78-A982EABCE431</string>
+			<string>7C44E352-8873-51A7-99CA-93E4F2CF67EB</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>PayloadDisplayName</key>
-			<string>Games, Streaming &amp; Social Web Filter</string>
+			<string>Filtre web – Jeux</string>
 			<key>ContentFilterUUID</key>
-			<string>73AFC9B1-1BCB-4464-9BE8-00D0EB4D5B08</string>
+			<string>98E95A70-D749-5EA2-8748-F9CF6845B379</string>
 			<key>FilterType</key>
 			<string>BuiltIn</string>
 			<key>AutoFilterEnabled</key>
 			<false/>
 			<key>DenyListURLs</key>
 			<array>
-				<string>https://juegosonline.cl</string>
-				<string>http://juegosonline.cl</string>
-				<string>https://cokitos.com</string>
-				<string>http://cokitos.com</string>
-				<string>https://beinternetawesome.withgoogle.com</string>
-				<string>http://beinternetawesome.withgoogle.com</string>
-				<string>https://ludoteka.com</string>
-				<string>http://ludoteka.com</string>
-				<string>https://cristic.com</string>
-				<string>http://cristic.com</string>
-				<string>https://wordwall.net</string>
-				<string>http://wordwall.net</string>
-				<string>https://arbolabc.com</string>
-				<string>http://arbolabc.com</string>
-				<string>https://misjuegos.com</string>
-				<string>http://misjuegos.com</string>
-				<string>https://crazygames.com</string>
-				<string>http://crazygames.com</string>
-				<string>https://papergames.io</string>
-				<string>http://papergames.io</string>
-				<string>https://playhop.com</string>
-				<string>http://playhop.com</string>
-				<string>https://juegos.games</string>
-				<string>http://juegos.games</string>
 				<string>https://01-topsites.com</string>
 				<string>http://01-topsites.com</string>
 				<string>https://01jeux.net</string>
@@ -73,6 +49,10 @@
 				<string>http://1000juegosfriv.com</string>
 				<string>https://1000webgames.com</string>
 				<string>http://1000webgames.com</string>
+				<string>https://1001games.com</string>
+				<string>http://1001games.com</string>
+				<string>https://1001games.es</string>
+				<string>http://1001games.es</string>
 				<string>https://1001games.fr</string>
 				<string>http://1001games.fr</string>
 				<string>https://1001games.nl</string>
@@ -133,6 +113,8 @@
 				<string>http://2001jeux.com</string>
 				<string>https://2001jeux.fr</string>
 				<string>http://2001jeux.fr</string>
+				<string>https://2048.io</string>
+				<string>http://2048.io</string>
 				<string>https://2048game.com</string>
 				<string>http://2048game.com</string>
 				<string>https://247mahjong.com</string>
@@ -267,6 +249,8 @@
 				<string>http://absolutist.com</string>
 				<string>https://accel.game.covetfashion.com</string>
 				<string>http://accel.game.covetfashion.com</string>
+				<string>https://accounts.ea.com</string>
+				<string>http://accounts.ea.com</string>
 				<string>https://acid-play.com</string>
 				<string>http://acid-play.com</string>
 				<string>https://acno.tv</string>
@@ -279,6 +263,10 @@
 				<string>http://activ23.blogspot.com</string>
 				<string>https://activegamez.com</string>
 				<string>http://activegamez.com</string>
+				<string>https://activision.com</string>
+				<string>http://activision.com</string>
+				<string>https://activisionblizzard.com</string>
+				<string>http://activisionblizzard.com</string>
 				<string>https://actuajeux.info</string>
 				<string>http://actuajeux.info</string>
 				<string>https://actualite-jeux.com</string>
@@ -385,6 +373,12 @@
 				<string>http://alexo.org</string>
 				<string>https://alfy.com</string>
 				<string>http://alfy.com</string>
+				<string>https://algebra.best</string>
+				<string>http://algebra.best</string>
+				<string>https://algebra.monster</string>
+				<string>http://algebra.monster</string>
+				<string>https://algebra.vip</string>
+				<string>http://algebra.vip</string>
 				<string>https://alidhan.net</string>
 				<string>http://alidhan.net</string>
 				<string>https://alkon.com.ar</string>
@@ -457,6 +451,8 @@
 				<string>http://antitudegames.com</string>
 				<string>https://antiville.fr</string>
 				<string>http://antiville.fr</string>
+				<string>https://antstream.com</string>
+				<string>http://antstream.com</string>
 				<string>https://antwar.io</string>
 				<string>http://antwar.io</string>
 				<string>https://apeha.ru</string>
@@ -471,6 +467,8 @@
 				<string>http://apuzzlezone.com</string>
 				<string>https://ar.static.net</string>
 				<string>http://ar.static.net</string>
+				<string>https://arbolabc.com</string>
+				<string>http://arbolabc.com</string>
 				<string>https://arcade.com</string>
 				<string>http://arcade.com</string>
 				<string>https://arcade.espn.go.com</string>
@@ -725,6 +723,8 @@
 				<string>http://battleknight.es</string>
 				<string>https://battleknight.fr</string>
 				<string>http://battleknight.fr</string>
+				<string>https://battlenet.com.cn</string>
+				<string>http://battlenet.com.cn</string>
 				<string>https://battlepoint.io</string>
 				<string>http://battlepoint.io</string>
 				<string>https://battleship-game.org</string>
@@ -745,6 +745,8 @@
 				<string>http://beepworld.de</string>
 				<string>https://begamer.com</string>
 				<string>http://begamer.com</string>
+				<string>https://beinternetawesome.withgoogle.com</string>
+				<string>http://beinternetawesome.withgoogle.com</string>
 				<string>https://bellasara.com</string>
 				<string>http://bellasara.com</string>
 				<string>https://belle-belle-belle.com</string>
@@ -829,6 +831,8 @@
 				<string>http://bingoday.ws</string>
 				<string>https://bingozone.com</string>
 				<string>http://bingozone.com</string>
+				<string>https://biologyclass.club</string>
+				<string>http://biologyclass.club</string>
 				<string>https://bitefight.de</string>
 				<string>http://bitefight.de</string>
 				<string>https://bitefight.es</string>
@@ -867,10 +871,14 @@
 				<string>http://blitinteractive.com</string>
 				<string>https://blitzball.forumactif.com</string>
 				<string>http://blitzball.forumactif.com</string>
+				<string>https://blizzard.cn</string>
+				<string>http://blizzard.cn</string>
 				<string>https://blizzard.com</string>
 				<string>http://blizzard.com</string>
 				<string>https://blizzard.de</string>
 				<string>http://blizzard.de</string>
+				<string>https://blizzardgames.cn</string>
+				<string>http://blizzardgames.cn</string>
 				<string>https://blizzardguides.com</string>
 				<string>http://blizzardguides.com</string>
 				<string>https://blizzheart.com</string>
@@ -895,6 +903,10 @@
 				<string>http://blokus.com</string>
 				<string>https://bloodwars.net</string>
 				<string>http://bloodwars.net</string>
+				<string>https://blox.com</string>
+				<string>http://blox.com</string>
+				<string>https://bloxd.io</string>
+				<string>http://bloxd.io</string>
 				<string>https://blueblockgames.com</string>
 				<string>http://blueblockgames.com</string>
 				<string>https://bluemaxima.org</string>
@@ -905,8 +917,16 @@
 				<string>http://blueskied.com</string>
 				<string>https://bluesnews.com</string>
 				<string>http://bluesnews.com</string>
+				<string>https://blz-contentstack.com</string>
+				<string>http://blz-contentstack.com</string>
+				<string>https://blzstatic.cn</string>
+				<string>http://blzstatic.cn</string>
 				<string>https://bmxgames123.com</string>
 				<string>http://bmxgames123.com</string>
+				<string>https://bnet.163.com</string>
+				<string>http://bnet.163.com</string>
+				<string>https://bnet.cn</string>
+				<string>http://bnet.cn</string>
 				<string>https://boardgameman.com</string>
 				<string>http://boardgameman.com</string>
 				<string>https://boitastar.net</string>
@@ -1069,8 +1089,12 @@
 				<string>http://caiman.us</string>
 				<string>https://calaelen.com</string>
 				<string>http://calaelen.com</string>
+				<string>https://callofduty.com</string>
+				<string>http://callofduty.com</string>
 				<string>https://callofdutyfrance.com</string>
 				<string>http://callofdutyfrance.com</string>
+				<string>https://callofdutyleague.com</string>
+				<string>http://callofdutyleague.com</string>
 				<string>https://callofwar.com</string>
 				<string>http://callofwar.com</string>
 				<string>https://cam4.fr</string>
@@ -1289,6 +1313,8 @@
 				<string>http://cliquojeux.com</string>
 				<string>https://clodogame.fr</string>
 				<string>http://clodogame.fr</string>
+				<string>https://cloudsync-prod.s3.amazonaws.com</string>
+				<string>http://cloudsync-prod.s3.amazonaws.com</string>
 				<string>https://club-games.com</string>
 				<string>http://club-games.com</string>
 				<string>https://cmmuck.tripod.com</string>
@@ -1299,6 +1325,8 @@
 				<string>http://cod-france.com</string>
 				<string>https://cod-gamer.net</string>
 				<string>http://cod-gamer.net</string>
+				<string>https://codmwest.com</string>
+				<string>http://codmwest.com</string>
 				<string>https://coffee-break-games.com</string>
 				<string>http://coffee-break-games.com</string>
 				<string>https://coffreajouets.com</string>
@@ -1309,6 +1337,8 @@
 				<string>http://coin-pusher.com</string>
 				<string>https://cokemusic.com</string>
 				<string>http://cokemusic.com</string>
+				<string>https://cokitos.com</string>
+				<string>http://cokitos.com</string>
 				<string>https://coloriages.biz</string>
 				<string>http://coloriages.biz</string>
 				<string>https://colorir-online.com</string>
@@ -1317,6 +1347,8 @@
 				<string>http://columbiagames.com</string>
 				<string>https://colyseo.fr</string>
 				<string>http://colyseo.fr</string>
+				<string>https://combateggs.com</string>
+				<string>http://combateggs.com</string>
 				<string>https://combats.ru</string>
 				<string>http://combats.ru</string>
 				<string>https://combatsiege.com</string>
@@ -1439,6 +1471,8 @@
 				<string>http://criminalcrackdown.blogspot.com</string>
 				<string>https://crionyric.net</string>
 				<string>http://crionyric.net</string>
+				<string>https://cristic.com</string>
+				<string>http://cristic.com</string>
 				<string>https://croisade.com</string>
 				<string>http://croisade.com</string>
 				<string>https://croquemonster.com</string>
@@ -1455,8 +1489,12 @@
 				<string>http://cs.stalker-game.com</string>
 				<string>https://cs.vv.com</string>
 				<string>http://cs.vv.com</string>
+				<string>https://csgo.wmsj.cn</string>
+				<string>http://csgo.wmsj.cn</string>
 				<string>https://cubagames.com.br</string>
 				<string>http://cubagames.com.br</string>
+				<string>https://cubecraft.net</string>
+				<string>http://cubecraft.net</string>
 				<string>https://cuisinejeux.com</string>
 				<string>http://cuisinejeux.com</string>
 				<string>https://curvefever.com</string>
@@ -1545,6 +1583,8 @@
 				<string>http://davieboy.net</string>
 				<string>https://dawgsdk.org</string>
 				<string>http://dawgsdk.org</string>
+				<string>https://dawngate.com</string>
+				<string>http://dawngate.com</string>
 				<string>https://dawnofdreams.org</string>
 				<string>http://dawnofdreams.org</string>
 				<string>https://dawnofwargame.com</string>
@@ -1563,6 +1603,8 @@
 				<string>http://deadfrontier.com</string>
 				<string>https://deadgames.org</string>
 				<string>http://deadgames.org</string>
+				<string>https://deadlyegg.com</string>
+				<string>http://deadlyegg.com</string>
 				<string>https://deadofnight.com</string>
 				<string>http://deadofnight.com</string>
 				<string>https://deadwhale.com</string>
@@ -1571,6 +1613,10 @@
 				<string>http://dealer-lejeu.com</string>
 				<string>https://deathball.net</string>
 				<string>http://deathball.net</string>
+				<string>https://deathegg.life</string>
+				<string>http://deathegg.life</string>
+				<string>https://deathegg.world</string>
+				<string>http://deathegg.world</string>
 				<string>https://deathwalker.net</string>
 				<string>http://deathwalker.net</string>
 				<string>https://decerto.fr</string>
@@ -1601,6 +1647,8 @@
 				<string>http://delusion.de</string>
 				<string>https://demineur.project.free.fr</string>
 				<string>http://demineur.project.free.fr</string>
+				<string>https://demonware.net</string>
+				<string>http://demonware.net</string>
 				<string>https://demooniak.com</string>
 				<string>http://demooniak.com</string>
 				<string>https://demos.blackberry.com</string>
@@ -1693,6 +1741,10 @@
 				<string>http://dk-games.info</string>
 				<string>https://dkick.net</string>
 				<string>http://dkick.net</string>
+				<string>https://dl.steam.clngaa.com</string>
+				<string>http://dl.steam.clngaa.com</string>
+				<string>https://dl.steam.ksyna.com</string>
+				<string>http://dl.steam.ksyna.com</string>
 				<string>https://dl2.net</string>
 				<string>http://dl2.net</string>
 				<string>https://dob5.com</string>
@@ -1745,6 +1797,8 @@
 				<string>http://dot-invasion.com</string>
 				<string>https://dot3dgames.com</string>
 				<string>http://dot3dgames.com</string>
+				<string>https://dota2.wmsj.cn</string>
+				<string>http://dota2.wmsj.cn</string>
 				<string>https://dotjeux.com</string>
 				<string>http://dotjeux.com</string>
 				<string>https://doublegames.biz</string>
@@ -1781,6 +1835,8 @@
 				<string>http://dr.dk</string>
 				<string>https://draconomicon.free.fr</string>
 				<string>http://draconomicon.free.fr</string>
+				<string>https://dradis-prod.rdatasrv.net</string>
+				<string>http://dradis-prod.rdatasrv.net</string>
 				<string>https://dragon-hearts.net</string>
 				<string>http://dragon-hearts.net</string>
 				<string>https://dragon.topgame.com</string>
@@ -1877,10 +1933,22 @@
 				<string>http://e-univers.org</string>
 				<string>https://ea.com</string>
 				<string>http://ea.com</string>
+				<string>https://eac-cdn.com</string>
+				<string>http://eac-cdn.com</string>
 				<string>https://eactiv.com</string>
 				<string>http://eactiv.com</string>
+				<string>https://eamobile.com</string>
+				<string>http://eamobile.com</string>
 				<string>https://earthlost.de</string>
 				<string>http://earthlost.de</string>
+				<string>https://easports.com</string>
+				<string>http://easports.com</string>
+				<string>https://eastore.com</string>
+				<string>http://eastore.com</string>
+				<string>https://easy.ac</string>
+				<string>http://easy.ac</string>
+				<string>https://easyanticheat.net</string>
+				<string>http://easyanticheat.net</string>
 				<string>https://easymemory.my-free-games.com</string>
 				<string>http://easymemory.my-free-games.com</string>
 				<string>https://eaward.ru</string>
@@ -1907,6 +1975,42 @@
 				<string>http://efree-games.com</string>
 				<string>https://efreegame.com</string>
 				<string>http://efreegame.com</string>
+				<string>https://egg.dance</string>
+				<string>http://egg.dance</string>
+				<string>https://eggbattle.com</string>
+				<string>http://eggbattle.com</string>
+				<string>https://eggboy.club</string>
+				<string>http://eggboy.club</string>
+				<string>https://eggboy.me</string>
+				<string>http://eggboy.me</string>
+				<string>https://eggboy.xyz</string>
+				<string>http://eggboy.xyz</string>
+				<string>https://eggcombat.com</string>
+				<string>http://eggcombat.com</string>
+				<string>https://eggfacts.fun</string>
+				<string>http://eggfacts.fun</string>
+				<string>https://egggames.best</string>
+				<string>http://egggames.best</string>
+				<string>https://egghead.institute</string>
+				<string>http://egghead.institute</string>
+				<string>https://eggisthenewblack.com</string>
+				<string>http://eggisthenewblack.com</string>
+				<string>https://eggsarecool.com</string>
+				<string>http://eggsarecool.com</string>
+				<string>https://eggshock.com</string>
+				<string>http://eggshock.com</string>
+				<string>https://eggshock.me</string>
+				<string>http://eggshock.me</string>
+				<string>https://eggshock.net</string>
+				<string>http://eggshock.net</string>
+				<string>https://eggshooter.best</string>
+				<string>http://eggshooter.best</string>
+				<string>https://eggshooter.com</string>
+				<string>http://eggshooter.com</string>
+				<string>https://eggwarfare.com</string>
+				<string>http://eggwarfare.com</string>
+				<string>https://eggwars.io</string>
+				<string>http://eggwars.io</string>
 				<string>https://egosoft.com</string>
 				<string>http://egosoft.com</string>
 				<string>https://ehbgamer.com</string>
@@ -1995,6 +2099,8 @@
 				<string>http://epic-war.net</string>
 				<string>https://epicadventures.8m.net</string>
 				<string>http://epicadventures.8m.net</string>
+				<string>https://epicgames.com</string>
+				<string>http://epicgames.com</string>
 				<string>https://erenetoyun.com</string>
 				<string>http://erenetoyun.com</string>
 				<string>https://erepublik.com</string>
@@ -2387,6 +2493,8 @@
 				<string>http://fr.y8.com</string>
 				<string>https://fr2db.fr</string>
 				<string>http://fr2db.fr</string>
+				<string>https://fr9.es</string>
+				<string>http://fr9.es</string>
 				<string>https://fract.org</string>
 				<string>http://fract.org</string>
 				<string>https://fred.ba.free.fr</string>
@@ -2635,6 +2743,8 @@
 				<string>http://gabrielecirulli.github.io/2048</string>
 				<string>https://gagnerducash.com</string>
 				<string>http://gagnerducash.com</string>
+				<string>https://gaikai.com</string>
+				<string>http://gaikai.com</string>
 				<string>https://galactic-horizon.com</string>
 				<string>http://galactic-horizon.com</string>
 				<string>https://galactica-rpg.actifforum.com</string>
@@ -2947,6 +3057,8 @@
 				<string>http://gameosphere.fr</string>
 				<string>https://gamepapers.com</string>
 				<string>http://gamepapers.com</string>
+				<string>https://gamepass.com</string>
+				<string>http://gamepass.com</string>
 				<string>https://gamepedia.fr</string>
 				<string>http://gamepedia.fr</string>
 				<string>https://gamepilot.com</string>
@@ -3347,6 +3459,8 @@
 				<string>http://gamesmarket.com.au</string>
 				<string>https://gamesmedia.ca</string>
 				<string>http://gamesmedia.ca</string>
+				<string>https://gamesnacks.com</string>
+				<string>http://gamesnacks.com</string>
 				<string>https://gamesnatch.com</string>
 				<string>http://gamesnatch.com</string>
 				<string>https://gamesnepal.com</string>
@@ -3579,6 +3693,14 @@
 				<string>http://genshin.mihoyo.com</string>
 				<string>https://geojuegos.com</string>
 				<string>http://geojuegos.com</string>
+				<string>https://geometry.best</string>
+				<string>http://geometry.best</string>
+				<string>https://geometry.monster</string>
+				<string>http://geometry.monster</string>
+				<string>https://geometry.pw</string>
+				<string>http://geometry.pw</string>
+				<string>https://geometry.report</string>
+				<string>http://geometry.report</string>
 				<string>https://georgiapacificsoccer.com</string>
 				<string>http://georgiapacificsoccer.com</string>
 				<string>https://german-atlantis.de</string>
@@ -3689,6 +3811,14 @@
 				<string>http://godofwar.com</string>
 				<string>https://godwarriors.com</string>
 				<string>http://godwarriors.com</string>
+				<string>https://gog-cdn-lumen.secure2.footprint.net</string>
+				<string>http://gog-cdn-lumen.secure2.footprint.net</string>
+				<string>https://gog-statics.com</string>
+				<string>http://gog-statics.com</string>
+				<string>https://gog.com</string>
+				<string>http://gog.com</string>
+				<string>https://gogalaxy.com</string>
+				<string>http://gogalaxy.com</string>
 				<string>https://gogoall.net</string>
 				<string>http://gogoall.net</string>
 				<string>https://gogy.com</string>
@@ -3817,10 +3947,6 @@
 				<string>http://groovyjava.com</string>
 				<string>https://groupme.com</string>
 				<string>http://groupme.com</string>
-				<string>https://groups.google.com/d/forum/daily-web-proxies</string>
-				<string>http://groups.google.com/d/forum/daily-web-proxies</string>
-				<string>https://groups.google.com/forum/#!forum/daily-web-proxies</string>
-				<string>http://groups.google.com/forum/#!forum/daily-web-proxies</string>
 				<string>https://grrlswrrld.com</string>
 				<string>http://grrlswrrld.com</string>
 				<string>https://gry.hitz.pl</string>
@@ -3917,12 +4043,16 @@
 				<string>http://happywheels.fr</string>
 				<string>https://happywheels2online.com</string>
 				<string>http://happywheels2online.com</string>
+				<string>https://hardboiled.life</string>
+				<string>http://hardboiled.life</string>
 				<string>https://hardestgameever.net</string>
 				<string>http://hardestgameever.net</string>
 				<string>https://hardgame2.com</string>
 				<string>http://hardgame2.com</string>
 				<string>https://hardpornsex.net</string>
 				<string>http://hardpornsex.net</string>
+				<string>https://hardshell.life</string>
+				<string>http://hardshell.life</string>
 				<string>https://harpiesbizarre.com</string>
 				<string>http://harpiesbizarre.com</string>
 				<string>https://harshlands.net</string>
@@ -3983,6 +4113,10 @@
 				<string>http://hipodromosanisidro.com</string>
 				<string>https://hitentertainment.com</string>
 				<string>http://hitentertainment.com</string>
+				<string>https://hitman.com</string>
+				<string>http://hitman.com</string>
+				<string>https://hitman.io</string>
+				<string>http://hitman.io</string>
 				<string>https://hivegames.com</string>
 				<string>http://hivegames.com</string>
 				<string>https://hobbit.weezeewig.com</string>
@@ -4085,6 +4219,8 @@
 				<string>http://huluwatcher.com</string>
 				<string>https://human-epic.com</string>
 				<string>http://human-epic.com</string>
+				<string>https://humanorganising.org</string>
+				<string>http://humanorganising.org</string>
 				<string>https://humblebundle.com</string>
 				<string>http://humblebundle.com</string>
 				<string>https://hyjoo.com</string>
@@ -4233,6 +4369,8 @@
 				<string>http://iogames.fr</string>
 				<string>https://iogames.space</string>
 				<string>http://iogames.space</string>
+				<string>https://ioi.dk</string>
+				<string>http://ioi.dk</string>
 				<string>https://iotp.net</string>
 				<string>http://iotp.net</string>
 				<string>https://iplay.com</string>
@@ -4247,12 +4385,16 @@
 				<string>http://isketch.net</string>
 				<string>https://iskullgames.com</string>
 				<string>http://iskullgames.com</string>
+				<string>https://isladejuegos.com</string>
+				<string>http://isladejuegos.com</string>
 				<string>https://isladejuegos.es</string>
 				<string>http://isladejuegos.es</string>
 				<string>https://islandforce.com</string>
 				<string>http://islandforce.com</string>
 				<string>https://isogames.com</string>
 				<string>http://isogames.com</string>
+				<string>https://itch.io</string>
+				<string>http://itch.io</string>
 				<string>https://itexpressions.com</string>
 				<string>http://itexpressions.com</string>
 				<string>https://itsnotbadatall.com</string>
@@ -4953,6 +5095,8 @@
 				<string>http://juegon.com</string>
 				<string>https://juegopixel.com</string>
 				<string>http://juegopixel.com</string>
+				<string>https://juegos.as.com</string>
+				<string>http://juegos.as.com</string>
 				<string>https://juegos.canalquo.com</string>
 				<string>http://juegos.canalquo.com</string>
 				<string>https://juegos.com</string>
@@ -4961,6 +5105,10 @@
 				<string>http://juegos.com.ar</string>
 				<string>https://juegos.com.py</string>
 				<string>http://juegos.com.py</string>
+				<string>https://juegos.elpais.com</string>
+				<string>http://juegos.elpais.com</string>
+				<string>https://juegos.games</string>
+				<string>http://juegos.games</string>
 				<string>https://juegos.microsiervos.com</string>
 				<string>http://juegos.microsiervos.com</string>
 				<string>https://juegos.miportal.es</string>
@@ -5027,6 +5175,8 @@
 				<string>http://juegosgt.com</string>
 				<string>https://juegosguays.es</string>
 				<string>http://juegosguays.es</string>
+				<string>https://juegosinfantilespum.com</string>
+				<string>http://juegosinfantilespum.com</string>
 				<string>https://juegosipo.com</string>
 				<string>http://juegosipo.com</string>
 				<string>https://juegosjuegos.com</string>
@@ -5043,6 +5193,8 @@
 				<string>http://juegosnova.com</string>
 				<string>https://juegosole.com</string>
 				<string>http://juegosole.com</string>
+				<string>https://juegosonline.cl</string>
+				<string>http://juegosonline.cl</string>
 				<string>https://juegosonlineflash.com</string>
 				<string>http://juegosonlineflash.com</string>
 				<string>https://juegossssss.blogspot.com</string>
@@ -5379,6 +5531,8 @@
 				<string>http://le-sudoku.fr</string>
 				<string>https://leadium.com</string>
 				<string>http://leadium.com</string>
+				<string>https://leagueoflegends.co.kr</string>
+				<string>http://leagueoflegends.co.kr</string>
 				<string>https://leagueoflegends.com</string>
 				<string>http://leagueoflegends.com</string>
 				<string>https://learngames.com</string>
@@ -5515,10 +5669,16 @@
 				<string>http://loisirsjeux10.free.fr</string>
 				<string>https://lojrafalasonline.com</string>
 				<string>http://lojrafalasonline.com</string>
+				<string>https://lol.riotgames.com</string>
+				<string>http://lol.riotgames.com</string>
 				<string>https://lolbeans.io</string>
 				<string>http://lolbeans.io</string>
 				<string>https://lolesports.com</string>
 				<string>http://lolesports.com</string>
+				<string>https://lolstatic.com</string>
+				<string>http://lolstatic.com</string>
+				<string>https://lolusercontent.com</string>
+				<string>http://lolusercontent.com</string>
 				<string>https://lonelycatgames.com</string>
 				<string>http://lonelycatgames.com</string>
 				<string>https://looki.de</string>
@@ -5555,6 +5715,8 @@
 				<string>http://ludi.com</string>
 				<string>https://ludobox.fr</string>
 				<string>http://ludobox.fr</string>
+				<string>https://ludoteka.com</string>
+				<string>http://ludoteka.com</string>
 				<string>https://lunchtimers.com</string>
 				<string>http://lunchtimers.com</string>
 				<string>https://lutc.freeservers.com</string>
@@ -5693,8 +5855,26 @@
 				<string>http://massivemusicquiz.com</string>
 				<string>https://matazone.co.uk</string>
 				<string>http://matazone.co.uk</string>
+				<string>https://math.international</string>
+				<string>http://math.international</string>
+				<string>https://mathactivity.club</string>
+				<string>http://mathactivity.club</string>
+				<string>https://mathactivity.xyz</string>
+				<string>http://mathactivity.xyz</string>
+				<string>https://mathdrills.info</string>
+				<string>http://mathdrills.info</string>
+				<string>https://mathdrills.life</string>
+				<string>http://mathdrills.life</string>
+				<string>https://mathfun.rocks</string>
+				<string>http://mathfun.rocks</string>
 				<string>https://mathgames-online.com</string>
 				<string>http://mathgames-online.com</string>
+				<string>https://mathgames.world</string>
+				<string>http://mathgames.world</string>
+				<string>https://mathlete.fun</string>
+				<string>http://mathlete.fun</string>
+				<string>https://mathlete.pro</string>
+				<string>http://mathlete.pro</string>
 				<string>https://mathplayground.com</string>
 				<string>http://mathplayground.com</string>
 				<string>https://mathsisfun.com</string>
@@ -5729,6 +5909,8 @@
 				<string>http://mediagecko.com</string>
 				<string>https://medieval-war.com</string>
 				<string>http://medieval-war.com</string>
+				<string>https://meeland.io</string>
+				<string>http://meeland.io</string>
 				<string>https://meetinggame.fr</string>
 				<string>http://meetinggame.fr</string>
 				<string>https://megagames.com</string>
@@ -5747,6 +5929,8 @@
 				<string>http://megamers.com</string>
 				<string>https://megamud.net</string>
 				<string>http://megamud.net</string>
+				<string>https://megasmp.gg</string>
+				<string>http://megasmp.gg</string>
 				<string>https://menato.net</string>
 				<string>http://menato.net</string>
 				<string>https://merc.zone</string>
@@ -5825,8 +6009,14 @@
 				<string>http://minecraft-france.fr</string>
 				<string>https://minecraft-gratuit.fr</string>
 				<string>http://minecraft-gratuit.fr</string>
+				<string>https://minecraft-services.net</string>
+				<string>http://minecraft-services.net</string>
 				<string>https://minecraft.fr</string>
 				<string>http://minecraft.fr</string>
+				<string>https://minecraft.net</string>
+				<string>http://minecraft.net</string>
+				<string>https://minecraftservices.com</string>
+				<string>http://minecraftservices.com</string>
 				<string>https://minefield.fr</string>
 				<string>http://minefield.fr</string>
 				<string>https://minesweeperonline.com</string>
@@ -5861,6 +6051,8 @@
 				<string>http://minijeux.free.fr</string>
 				<string>https://minijogos.com.br</string>
 				<string>http://minijogos.com.br</string>
+				<string>https://minijuegos.com</string>
+				<string>http://minijuegos.com</string>
 				<string>https://minijuegos.es</string>
 				<string>http://minijuegos.es</string>
 				<string>https://minijuegostop.com.mx</string>
@@ -5881,6 +6073,8 @@
 				<string>http://mirajuegos.com</string>
 				<string>https://miscgames.com</string>
 				<string>http://miscgames.com</string>
+				<string>https://misjuegos.com</string>
+				<string>http://misjuegos.com</string>
 				<string>https://misjuegosonline.es</string>
 				<string>http://misjuegosonline.es</string>
 				<string>https://missfizz.com</string>
@@ -5931,6 +6125,8 @@
 				<string>http://mogelpower.de</string>
 				<string>https://mohsye.com</string>
 				<string>http://mohsye.com</string>
+				<string>https://mojang.com</string>
+				<string>http://mojang.com</string>
 				<string>https://mojehry.cz</string>
 				<string>http://mojehry.cz</string>
 				<string>https://mokuton.forumactif.com</string>
@@ -6141,6 +6337,8 @@
 				<string>http://navikid.net</string>
 				<string>https://nbstuff.com</string>
 				<string>http://nbstuff.com</string>
+				<string>https://nearpolar.com</string>
+				<string>http://nearpolar.com</string>
 				<string>https://neave.com</string>
 				<string>http://neave.com</string>
 				<string>https://nebelseetal.de</string>
@@ -6195,6 +6393,8 @@
 				<string>http://newbreedsoftware.com</string>
 				<string>https://newgamernation.com</string>
 				<string>http://newgamernation.com</string>
+				<string>https://newgrounds.com</string>
+				<string>http://newgrounds.com</string>
 				<string>https://news.dengeki.com</string>
 				<string>http://news.dengeki.com</string>
 				<string>https://newsandentertainment.com</string>
@@ -6239,20 +6439,44 @@
 				<string>http://nintendo-superbaston.forumactif.com</string>
 				<string>https://nintendo-town.fr</string>
 				<string>http://nintendo-town.fr</string>
+				<string>https://nintendo.be</string>
+				<string>http://nintendo.be</string>
+				<string>https://nintendo.co.jp</string>
+				<string>http://nintendo.co.jp</string>
+				<string>https://nintendo.co.uk</string>
+				<string>http://nintendo.co.uk</string>
 				<string>https://nintendo.com</string>
 				<string>http://nintendo.com</string>
+				<string>https://nintendo.com.au</string>
+				<string>http://nintendo.com.au</string>
 				<string>https://nintendo.de</string>
 				<string>http://nintendo.de</string>
 				<string>https://nintendo.es</string>
 				<string>http://nintendo.es</string>
+				<string>https://nintendo.eu</string>
+				<string>http://nintendo.eu</string>
 				<string>https://nintendo.fr</string>
 				<string>http://nintendo.fr</string>
+				<string>https://nintendo.it</string>
+				<string>http://nintendo.it</string>
+				<string>https://nintendo.jp</string>
+				<string>http://nintendo.jp</string>
+				<string>https://nintendo.net</string>
+				<string>http://nintendo.net</string>
+				<string>https://nintendo.nl</string>
+				<string>http://nintendo.nl</string>
+				<string>https://nintendo.pt</string>
+				<string>http://nintendo.pt</string>
 				<string>https://nintendo8.com</string>
 				<string>http://nintendo8.com</string>
 				<string>https://nintendolesite.com</string>
 				<string>http://nintendolesite.com</string>
 				<string>https://nintendomax.com</string>
 				<string>http://nintendomax.com</string>
+				<string>https://nintendoswitch.cn</string>
+				<string>http://nintendoswitch.cn</string>
+				<string>https://nintendowifi.net</string>
+				<string>http://nintendowifi.net</string>
 				<string>https://niowar.free.fr</string>
 				<string>http://niowar.free.fr</string>
 				<string>https://nitroclash.io</string>
@@ -6293,6 +6517,8 @@
 				<string>http://notube.net</string>
 				<string>https://novelgames.com</string>
 				<string>http://novelgames.com</string>
+				<string>https://now.gg</string>
+				<string>http://now.gg</string>
 				<string>https://nowgamer.com</string>
 				<string>http://nowgamer.com</string>
 				<string>https://nuke.zone</string>
@@ -6457,8 +6683,12 @@
 				<string>http://orderofazeroth.org</string>
 				<string>https://ordspil.dk</string>
 				<string>http://ordspil.dk</string>
+				<string>https://origin-a.akamaihd.net</string>
+				<string>http://origin-a.akamaihd.net</string>
 				<string>https://origin.com</string>
 				<string>http://origin.com</string>
+				<string>https://origin.tv</string>
+				<string>http://origin.tv</string>
 				<string>https://origins-return.fr</string>
 				<string>http://origins-return.fr</string>
 				<string>https://oriongame.fr</string>
@@ -6477,6 +6707,8 @@
 				<string>http://outsidetheboxsoftware.com</string>
 				<string>https://outwar.com</string>
 				<string>http://outwar.com</string>
+				<string>https://overeasy.club</string>
+				<string>http://overeasy.club</string>
 				<string>https://overgame.forumpro.fr</string>
 				<string>http://overgame.forumpro.fr</string>
 				<string>https://owensworld.com</string>
@@ -6511,6 +6743,8 @@
 				<string>http://paginainizio.com</string>
 				<string>https://paisdelosjuegos.com</string>
 				<string>http://paisdelosjuegos.com</string>
+				<string>https://paisdelosjuegos.es</string>
+				<string>http://paisdelosjuegos.es</string>
 				<string>https://paixnidiaxl.gr</string>
 				<string>http://paixnidiaxl.gr</string>
 				<string>https://pampamtus.com</string>
@@ -6535,6 +6769,8 @@
 				<string>http://paper-io.com</string>
 				<string>https://paper.io</string>
 				<string>http://paper.io</string>
+				<string>https://papergames.io</string>
+				<string>http://papergames.io</string>
 				<string>https://paperracer.com</string>
 				<string>http://paperracer.com</string>
 				<string>https://paradajuegos.com</string>
@@ -6727,6 +6963,8 @@
 				<string>http://plastelina.net</string>
 				<string>https://plastico.tv</string>
 				<string>http://plastico.tv</string>
+				<string>https://platoapp.com</string>
+				<string>http://platoapp.com</string>
 				<string>https://play-free-online-games.com</string>
 				<string>http://play-free-online-games.com</string>
 				<string>https://play-tetris-online.com</string>
@@ -6757,6 +6995,8 @@
 				<string>http://playaholics.com</string>
 				<string>https://playamo.sk</string>
 				<string>http://playamo.sk</string>
+				<string>https://playartifact.com</string>
+				<string>http://playartifact.com</string>
 				<string>https://playasport.com</string>
 				<string>http://playasport.com</string>
 				<string>https://playbiolab.com</string>
@@ -6797,6 +7037,8 @@
 				<string>http://playgamesclub.com</string>
 				<string>https://playgamespro.com</string>
 				<string>http://playgamespro.com</string>
+				<string>https://playhop.com</string>
+				<string>http://playhop.com</string>
 				<string>https://playhry.sk</string>
 				<string>http://playhry.sk</string>
 				<string>https://playhub.com</string>
@@ -6833,8 +7075,14 @@
 				<string>http://playrix.com</string>
 				<string>https://playrun3unblocked.com</string>
 				<string>http://playrun3unblocked.com</string>
+				<string>https://playstation-cloud.com</string>
+				<string>http://playstation-cloud.com</string>
+				<string>https://playstation-cloud.net</string>
+				<string>http://playstation-cloud.net</string>
 				<string>https://playstation.com</string>
 				<string>http://playstation.com</string>
+				<string>https://playstation.net</string>
+				<string>http://playstation.net</string>
 				<string>https://playthisgame.com</string>
 				<string>http://playthisgame.com</string>
 				<string>https://playtika.com</string>
@@ -6843,6 +7091,8 @@
 				<string>http://playtonium.com</string>
 				<string>https://playtopia.fr</string>
 				<string>http://playtopia.fr</string>
+				<string>https://playtropolis.com</string>
+				<string>http://playtropolis.com</string>
 				<string>https://playvalorant.com</string>
 				<string>http://playvalorant.com</string>
 				<string>https://playzone.cz</string>
@@ -6947,6 +7197,8 @@
 				<string>http://powerpets.com</string>
 				<string>https://powzone.com</string>
 				<string>http://powzone.com</string>
+				<string>https://poxel.io</string>
+				<string>http://poxel.io</string>
 				<string>https://poxnora.com</string>
 				<string>http://poxnora.com</string>
 				<string>https://pparcade.com</string>
@@ -7037,6 +7289,8 @@
 				<string>http://puzzletfactory.com</string>
 				<string>https://puzzletime.free.fr</string>
 				<string>http://puzzletime.free.fr</string>
+				<string>https://pvp.net</string>
+				<string>http://pvp.net</string>
 				<string>https://pw-games.com</string>
 				<string>http://pw-games.com</string>
 				<string>https://pybem.sourceforge.net</string>
@@ -7125,6 +7379,20 @@
 				<string>http://rawcade.com</string>
 				<string>https://razerzone.com</string>
 				<string>http://razerzone.com</string>
+				<string>https://rbx.cn</string>
+				<string>http://rbx.cn</string>
+				<string>https://rbx.com</string>
+				<string>http://rbx.com</string>
+				<string>https://rbxadder.com</string>
+				<string>http://rbxadder.com</string>
+				<string>https://rbxcdn.com</string>
+				<string>http://rbxcdn.com</string>
+				<string>https://rbxcdn.net</string>
+				<string>http://rbxcdn.net</string>
+				<string>https://rbxinfra.com</string>
+				<string>http://rbxinfra.com</string>
+				<string>https://rbxinfra.net</string>
+				<string>http://rbxinfra.net</string>
 				<string>https://rci-jeux.com</string>
 				<string>http://rci-jeux.com</string>
 				<string>https://readcomiconline.to</string>
@@ -7193,6 +7461,8 @@
 				<string>http://rfonline.jp</string>
 				<string>https://rggames.com.br</string>
 				<string>http://rggames.com.br</string>
+				<string>https://rgpub.io</string>
+				<string>http://rgpub.io</string>
 				<string>https://rhostmush.com</string>
 				<string>http://rhostmush.com</string>
 				<string>https://ribbitarena.kidswb.com</string>
@@ -7209,8 +7479,14 @@
 				<string>http://riftgame.com</string>
 				<string>https://rinconjuegos.com</string>
 				<string>http://rinconjuegos.com</string>
+				<string>https://riotcdn.com</string>
+				<string>http://riotcdn.com</string>
+				<string>https://riotcdn.net</string>
+				<string>http://riotcdn.net</string>
 				<string>https://riotgames.com</string>
 				<string>http://riotgames.com</string>
+				<string>https://risenegg.com</string>
+				<string>http://risenegg.com</string>
 				<string>https://riseoflords.com</string>
 				<string>http://riseoflords.com</string>
 				<string>https://risingstormgame.com</string>
@@ -7229,14 +7505,24 @@
 				<string>http://rivierahotel.com</string>
 				<string>https://rm.vx.love.free.fr</string>
 				<string>http://rm.vx.love.free.fr</string>
+				<string>https://roblox.cn</string>
+				<string>http://roblox.cn</string>
 				<string>https://roblox.com</string>
 				<string>http://roblox.com</string>
+				<string>https://roblox.qq.com</string>
+				<string>http://roblox.qq.com</string>
+				<string>https://robloxcdn.com</string>
+				<string>http://robloxcdn.com</string>
+				<string>https://robloxdev.cn</string>
+				<string>http://robloxdev.cn</string>
 				<string>https://robmanuel.blogspot.com</string>
 				<string>http://robmanuel.blogspot.com</string>
 				<string>https://robotduck.com</string>
 				<string>http://robotduck.com</string>
 				<string>https://robotjamgames.com</string>
 				<string>http://robotjamgames.com</string>
+				<string>https://rocketgoal.io</string>
+				<string>http://rocketgoal.io</string>
 				<string>https://rocketsnail.com</string>
 				<string>http://rocketsnail.com</string>
 				<string>https://rocksolidarcade.com</string>
@@ -7301,6 +7587,10 @@
 				<string>http://rpguides.de</string>
 				<string>https://rpgwo.com</string>
 				<string>http://rpgwo.com</string>
+				<string>https://rsg.sc</string>
+				<string>http://rsg.sc</string>
+				<string>https://rtm.tnt-ea.com</string>
+				<string>http://rtm.tnt-ea.com</string>
 				<string>https://rubiks.com</string>
 				<string>http://rubiks.com</string>
 				<string>https://rubiquiz.com</string>
@@ -7321,6 +7611,8 @@
 				<string>http://run3-unblocked.com</string>
 				<string>https://rustyarcade.com</string>
 				<string>http://rustyarcade.com</string>
+				<string>https://s.team</string>
+				<string>http://s.team</string>
 				<string>https://sacrifices.forum2jeux.com</string>
 				<string>http://sacrifices.forum2jeux.com</string>
 				<string>https://safaristory.com</string>
@@ -7353,6 +7645,8 @@
 				<string>http://saydesign.com</string>
 				<string>https://scatlaws.com</string>
 				<string>http://scatlaws.com</string>
+				<string>https://scea.com</string>
+				<string>http://scea.com</string>
 				<string>https://sceneario.com</string>
 				<string>http://sceneario.com</string>
 				<string>https://schackonline.com</string>
@@ -7371,6 +7665,14 @@
 				<string>http://scorpion.startrek-rebellion.com</string>
 				<string>https://scorpnabier.blogspot.com</string>
 				<string>http://scorpnabier.blogspot.com</string>
+				<string>https://scrambled.tech</string>
+				<string>http://scrambled.tech</string>
+				<string>https://scrambled.today</string>
+				<string>http://scrambled.today</string>
+				<string>https://scrambled.us</string>
+				<string>http://scrambled.us</string>
+				<string>https://scrambled.world</string>
+				<string>http://scrambled.world</string>
 				<string>https://scratch.mit.edu/projects/3298856</string>
 				<string>http://scratch.mit.edu/projects/3298856</string>
 				<string>https://se-network.de</string>
@@ -7447,8 +7749,38 @@
 				<string>http://sheeparcade.com</string>
 				<string>https://shegame.com</string>
 				<string>http://shegame.com</string>
+				<string>https://shellgame.me</string>
+				<string>http://shellgame.me</string>
+				<string>https://shellplay.live</string>
+				<string>http://shellplay.live</string>
+				<string>https://shellshock.guru</string>
+				<string>http://shellshock.guru</string>
 				<string>https://shellshock.io</string>
 				<string>http://shellshock.io</string>
+				<string>https://shellshockers.best</string>
+				<string>http://shellshockers.best</string>
+				<string>https://shellshockers.ca</string>
+				<string>http://shellshockers.ca</string>
+				<string>https://shellshockers.club</string>
+				<string>http://shellshockers.club</string>
+				<string>https://shellshockers.life</string>
+				<string>http://shellshockers.life</string>
+				<string>https://shellshockers.site</string>
+				<string>http://shellshockers.site</string>
+				<string>https://shellshockers.today</string>
+				<string>http://shellshockers.today</string>
+				<string>https://shellshockers.us</string>
+				<string>http://shellshockers.us</string>
+				<string>https://shellshockers.website</string>
+				<string>http://shellshockers.website</string>
+				<string>https://shellshockers.wiki</string>
+				<string>http://shellshockers.wiki</string>
+				<string>https://shellshockers.world</string>
+				<string>http://shellshockers.world</string>
+				<string>https://shellshockers.xyz</string>
+				<string>http://shellshockers.xyz</string>
+				<string>https://shellsocks.com</string>
+				<string>http://shellsocks.com</string>
 				<string>https://shender4.com</string>
 				<string>http://shender4.com</string>
 				<string>https://sherestyra.de</string>
@@ -7481,12 +7813,16 @@
 				<string>http://shrapnelgames.com</string>
 				<string>https://siftheads.org</string>
 				<string>http://siftheads.org</string>
+				<string>https://signin.ea.com</string>
+				<string>http://signin.ea.com</string>
 				<string>https://silberland.at</string>
 				<string>http://silberland.at</string>
 				<string>https://siliconera.com</string>
 				<string>http://siliconera.com</string>
 				<string>https://silvergame.com</string>
 				<string>http://silvergame.com</string>
+				<string>https://silvergames.com</string>
+				<string>http://silvergames.com</string>
 				<string>https://silverwolf-den.com</string>
 				<string>http://silverwolf-den.com</string>
 				<string>https://simcarriere.com</string>
@@ -7511,78 +7847,6 @@
 				<string>http://sinuousgame.com</string>
 				<string>https://sitedegames.com</string>
 				<string>http://sitedegames.com</string>
-				<string>https://sites.google.com/site/agariounblocked</string>
-				<string>http://sites.google.com/site/agariounblocked</string>
-				<string>https://sites.google.com/site/albin19832</string>
-				<string>http://sites.google.com/site/albin19832</string>
-				<string>https://sites.google.com/site/arcade56games</string>
-				<string>http://sites.google.com/site/arcade56games</string>
-				<string>https://sites.google.com/site/chromebookhack</string>
-				<string>http://sites.google.com/site/chromebookhack</string>
-				<string>https://sites.google.com/site/eaglepassunblockedgames</string>
-				<string>http://sites.google.com/site/eaglepassunblockedgames</string>
-				<string>https://sites.google.com/site/fullunblockedmovies24</string>
-				<string>http://sites.google.com/site/fullunblockedmovies24</string>
-				<string>https://sites.google.com/site/kriigames</string>
-				<string>http://sites.google.com/site/kriigames</string>
-				<string>https://sites.google.com/site/laptoparcade</string>
-				<string>http://sites.google.com/site/laptoparcade</string>
-				<string>https://sites.google.com/site/megaunblockedgames</string>
-				<string>http://sites.google.com/site/megaunblockedgames</string>
-				<string>https://sites.google.com/site/millseagles</string>
-				<string>http://sites.google.com/site/millseagles</string>
-				<string>https://sites.google.com/site/minimunch57games</string>
-				<string>http://sites.google.com/site/minimunch57games</string>
-				<string>https://sites.google.com/site/minimunch57gameurls3</string>
-				<string>http://sites.google.com/site/minimunch57gameurls3</string>
-				<string>https://sites.google.com/site/new2studyhall2/games</string>
-				<string>http://sites.google.com/site/new2studyhall2/games</string>
-				<string>https://sites.google.com/site/noodelcade</string>
-				<string>http://sites.google.com/site/noodelcade</string>
-				<string>https://sites.google.com/site/playfunblocked</string>
-				<string>http://sites.google.com/site/playfunblocked</string>
-				<string>https://sites.google.com/site/punblockedgames</string>
-				<string>http://sites.google.com/site/punblockedgames</string>
-				<string>https://sites.google.com/site/subgfyfs</string>
-				<string>http://sites.google.com/site/subgfyfs</string>
-				<string>https://sites.google.com/site/unblockedadventures</string>
-				<string>http://sites.google.com/site/unblockedadventures</string>
-				<string>https://sites.google.com/site/unblockedgames1738</string>
-				<string>http://sites.google.com/site/unblockedgames1738</string>
-				<string>https://sites.google.com/site/unblockedgames24h</string>
-				<string>http://sites.google.com/site/unblockedgames24h</string>
-				<string>https://sites.google.com/site/unblockedgames2x</string>
-				<string>http://sites.google.com/site/unblockedgames2x</string>
-				<string>https://sites.google.com/site/unblockedgames333</string>
-				<string>http://sites.google.com/site/unblockedgames333</string>
-				<string>https://sites.google.com/site/unblockedgames4me</string>
-				<string>http://sites.google.com/site/unblockedgames4me</string>
-				<string>https://sites.google.com/site/unblockedgames66</string>
-				<string>http://sites.google.com/site/unblockedgames66</string>
-				<string>https://sites.google.com/site/unblockedgames77</string>
-				<string>http://sites.google.com/site/unblockedgames77</string>
-				<string>https://sites.google.com/site/unblockedgamesaz</string>
-				<string>http://sites.google.com/site/unblockedgamesaz</string>
-				<string>https://sites.google.com/site/unblockedgamesbeast</string>
-				<string>http://sites.google.com/site/unblockedgamesbeast</string>
-				<string>https://sites.google.com/site/unblockedgamesbolich</string>
-				<string>http://sites.google.com/site/unblockedgamesbolich</string>
-				<string>https://sites.google.com/site/unblockedgamescoolmath</string>
-				<string>http://sites.google.com/site/unblockedgamescoolmath</string>
-				<string>https://sites.google.com/site/unblockedgamesk10</string>
-				<string>http://sites.google.com/site/unblockedgamesk10</string>
-				<string>https://sites.google.com/site/unblockedgamesonlinefree</string>
-				<string>http://sites.google.com/site/unblockedgamesonlinefree</string>
-				<string>https://sites.google.com/site/unblockedgamesportal</string>
-				<string>http://sites.google.com/site/unblockedgamesportal</string>
-				<string>https://sites.google.com/site/unblockedgamesvevo</string>
-				<string>http://sites.google.com/site/unblockedgamesvevo</string>
-				<string>https://sites.google.com/site/unblockedgamesweebly</string>
-				<string>http://sites.google.com/site/unblockedgamesweebly</string>
-				<string>https://sites.google.com/site/unblockedmovies1</string>
-				<string>http://sites.google.com/site/unblockedmovies1</string>
-				<string>https://sites.google.com/site/unblockurgames</string>
-				<string>http://sites.google.com/site/unblockurgames</string>
 				<string>https://sixteen-tons.de</string>
 				<string>http://sixteen-tons.de</string>
 				<string>https://skribbl.io</string>
@@ -7669,6 +7933,8 @@
 				<string>http://soccerproject.com</string>
 				<string>https://socialgameblog.fr</string>
 				<string>http://socialgameblog.fr</string>
+				<string>https://softboiled.club</string>
+				<string>http://softboiled.club</string>
 				<string>https://softgames.com</string>
 				<string>http://softgames.com</string>
 				<string>https://softnyx-latino.net</string>
@@ -7699,6 +7965,8 @@
 				<string>http://sonicgames.ws</string>
 				<string>https://sonicteam.com</string>
 				<string>http://sonicteam.com</string>
+				<string>https://sonyentertainmentnetwork.com</string>
+				<string>http://sonyentertainmentnetwork.com</string>
 				<string>https://sorpiland.com</string>
 				<string>http://sorpiland.com</string>
 				<string>https://soscerveau.com</string>
@@ -7869,8 +8137,16 @@
 				<string>http://squareport.de</string>
 				<string>https://ssega.com</string>
 				<string>http://ssega.com</string>
+				<string>https://ssl-lvlt.cdn.ea.com</string>
+				<string>http://ssl-lvlt.cdn.ea.com</string>
 				<string>https://ssrpg.forumpro.fr</string>
 				<string>http://ssrpg.forumpro.fr</string>
+				<string>https://st.dl.bscstorage.net</string>
+				<string>http://st.dl.bscstorage.net</string>
+				<string>https://st.dl.eccdnx.com</string>
+				<string>http://st.dl.eccdnx.com</string>
+				<string>https://st.dl.pinyuncloud.com</string>
+				<string>http://st.dl.pinyuncloud.com</string>
 				<string>https://stabfish.io</string>
 				<string>http://stabfish.io</string>
 				<string>https://stableking.com</string>
@@ -7917,22 +8193,62 @@
 				<string>http://starwarsmush.com</string>
 				<string>https://static.mygamecover.com</string>
 				<string>http://static.mygamecover.com</string>
+				<string>https://station.sony.com</string>
+				<string>http://station.sony.com</string>
 				<string>https://statuspage.io</string>
 				<string>http://statuspage.io</string>
 				<string>https://stavela.cz</string>
 				<string>http://stavela.cz</string>
 				<string>https://stealth-gamer.com</string>
 				<string>http://stealth-gamer.com</string>
+				<string>https://steam-api.com</string>
+				<string>http://steam-api.com</string>
+				<string>https://steam-chat.com</string>
+				<string>http://steam-chat.com</string>
 				<string>https://steam-trek.com</string>
 				<string>http://steam-trek.com</string>
+				<string>https://steambroadcast.akamaized.net</string>
+				<string>http://steambroadcast.akamaized.net</string>
+				<string>https://steamcdn-a.akamaihd.net</string>
+				<string>http://steamcdn-a.akamaihd.net</string>
+				<string>https://steamchina.com</string>
+				<string>http://steamchina.com</string>
+				<string>https://steamcommunity-a.akamaihd.net</string>
+				<string>http://steamcommunity-a.akamaihd.net</string>
 				<string>https://steamcommunity.com</string>
 				<string>http://steamcommunity.com</string>
+				<string>https://steamcontent.com</string>
+				<string>http://steamcontent.com</string>
+				<string>https://steamdeck.com</string>
+				<string>http://steamdeck.com</string>
 				<string>https://steamgames.com</string>
 				<string>http://steamgames.com</string>
+				<string>https://steampipe.akamaized.net</string>
+				<string>http://steampipe.akamaized.net</string>
+				<string>https://steampipe.steamcontent.tnkjmec.com</string>
+				<string>http://steampipe.steamcontent.tnkjmec.com</string>
 				<string>https://steampower1830.com</string>
 				<string>http://steampower1830.com</string>
 				<string>https://steampowered.com</string>
 				<string>http://steampowered.com</string>
+				<string>https://steampowered.com.8686c.com</string>
+				<string>http://steampowered.com.8686c.com</string>
+				<string>https://steamserver.net</string>
+				<string>http://steamserver.net</string>
+				<string>https://steamstatic.com</string>
+				<string>http://steamstatic.com</string>
+				<string>https://steamstatic.com.8686c.com</string>
+				<string>http://steamstatic.com.8686c.com</string>
+				<string>https://steamstore-a.akamaihd.net</string>
+				<string>http://steamstore-a.akamaihd.net</string>
+				<string>https://steamusercontent-a.akamaihd.net</string>
+				<string>http://steamusercontent-a.akamaihd.net</string>
+				<string>https://steamusercontent.com</string>
+				<string>http://steamusercontent.com</string>
+				<string>https://steamuserimages-a.akamaihd.net</string>
+				<string>http://steamuserimages-a.akamaihd.net</string>
+				<string>https://steamvideo-a.akamaihd.net</string>
+				<string>http://steamvideo-a.akamaihd.net</string>
 				<string>https://steinke.net</string>
 				<string>http://steinke.net</string>
 				<string>https://stellarium.ch</string>
@@ -8043,6 +8359,8 @@
 				<string>http://swath.net</string>
 				<string>https://swcombine.com</string>
 				<string>http://swcombine.com</string>
+				<string>https://swtor.com</string>
+				<string>http://swtor.com</string>
 				<string>https://sxe-anticheat.com</string>
 				<string>http://sxe-anticheat.com</string>
 				<string>https://sxe-injected.com</string>
@@ -8269,6 +8587,8 @@
 				<string>http://theplayforge.com</string>
 				<string>https://thesettlersonline.fr</string>
 				<string>http://thesettlersonline.fr</string>
+				<string>https://thesims3.com</string>
+				<string>http://thesims3.com</string>
 				<string>https://thesimsresource.com</string>
 				<string>http://thesimsresource.com</string>
 				<string>https://thetazzone.com</string>
@@ -8323,6 +8643,8 @@
 				<string>http://tkmoo-se.sourceforge.net</string>
 				<string>https://tlkgames.com</string>
 				<string>http://tlkgames.com</string>
+				<string>https://tnt-ea.com</string>
+				<string>http://tnt-ea.com</string>
 				<string>https://toadlife.net</string>
 				<string>http://toadlife.net</string>
 				<string>https://toby-land.com</string>
@@ -8333,6 +8655,8 @@
 				<string>http://todojuegosgratis.es</string>
 				<string>https://todooflash.com</string>
 				<string>http://todooflash.com</string>
+				<string>https://todosjuegosgratis.es</string>
+				<string>http://todosjuegosgratis.es</string>
 				<string>https://toilokdo.com</string>
 				<string>http://toilokdo.com</string>
 				<string>https://tombraiderchronicles.com</string>
@@ -8547,6 +8871,10 @@
 				<string>http://ubi.com</string>
 				<string>https://ubisoft.com</string>
 				<string>http://ubisoft.com</string>
+				<string>https://ubisoft.org</string>
+				<string>http://ubisoft.org</string>
+				<string>https://ubisoftconnect.com</string>
+				<string>http://ubisoftconnect.com</string>
 				<string>https://ucanplay.com</string>
 				<string>http://ucanplay.com</string>
 				<string>https://ucip.org</string>
@@ -8621,6 +8949,8 @@
 				<string>http://undeadreport.com</string>
 				<string>https://underdog.be</string>
 				<string>http://underdog.be</string>
+				<string>https://underlords.com</string>
+				<string>http://underlords.com</string>
 				<string>https://underworldfootball.com</string>
 				<string>http://underworldfootball.com</string>
 				<string>https://underzone.org</string>
@@ -8655,6 +8985,8 @@
 				<string>http://uptoten.com</string>
 				<string>https://urban-rivals.com</string>
 				<string>http://urban-rivals.com</string>
+				<string>https://urbanegger.com</string>
+				<string>http://urbanegger.com</string>
 				<string>https://urbanterror.info</string>
 				<string>http://urbanterror.info</string>
 				<string>https://urlmetriques.co</string>
@@ -8677,6 +9009,12 @@
 				<string>http://valhalla.com</string>
 				<string>https://valheru.com</string>
 				<string>http://valheru.com</string>
+				<string>https://valorant.scd.riotcdn.net</string>
+				<string>http://valorant.scd.riotcdn.net</string>
+				<string>https://valorant.secure.dyn.riotcdn.net</string>
+				<string>http://valorant.secure.dyn.riotcdn.net</string>
+				<string>https://valvesoftware.com</string>
+				<string>http://valvesoftware.com</string>
 				<string>https://vampire-ville.com</string>
 				<string>http://vampire-ville.com</string>
 				<string>https://vandal.net</string>
@@ -8689,6 +9027,8 @@
 				<string>http://vastempire.com</string>
 				<string>https://vdp2.free.fr</string>
 				<string>http://vdp2.free.fr</string>
+				<string>https://veck.io</string>
+				<string>http://veck.io</string>
 				<string>https://vectorpark.com</string>
 				<string>http://vectorpark.com</string>
 				<string>https://vegas-infos.de</string>
@@ -8761,6 +9101,10 @@
 				<string>http://vinted.com</string>
 				<string>https://vinted.fr</string>
 				<string>http://vinted.fr</string>
+				<string>https://violentegg.club</string>
+				<string>http://violentegg.club</string>
+				<string>https://violentegg.fun</string>
+				<string>http://violentegg.fun</string>
 				<string>https://viquagames.com</string>
 				<string>http://viquagames.com</string>
 				<string>https://viralgames.com</string>
@@ -8841,6 +9185,8 @@
 				<string>http://wargaming.net</string>
 				<string>https://warin.space</string>
 				<string>http://warin.space</string>
+				<string>https://warnerbrosgames.com</string>
+				<string>http://warnerbrosgames.com</string>
 				<string>https://warofdragons.com</string>
 				<string>http://warofdragons.com</string>
 				<string>https://warofdragons.de</string>
@@ -8911,6 +9257,10 @@
 				<string>http://weymery.com</string>
 				<string>https://wgamers.net</string>
 				<string>http://wgamers.net</string>
+				<string>https://wgcdn.co</string>
+				<string>http://wgcdn.co</string>
+				<string>https://wgcrowd.io</string>
+				<string>http://wgcrowd.io</string>
 				<string>https://wgt.com</string>
 				<string>http://wgt.com</string>
 				<string>https://whdownload.com</string>
@@ -8937,6 +9287,8 @@
 				<string>http://wixgames.co.uk</string>
 				<string>https://wizkidsgames.com</string>
 				<string>http://wizkidsgames.com</string>
+				<string>https://wmsjsteam.com</string>
+				<string>http://wmsjsteam.com</string>
 				<string>https://wocmud.org</string>
 				<string>http://wocmud.org</string>
 				<string>https://wolfhome.com</string>
@@ -8961,6 +9313,8 @@
 				<string>http://woolythinking.com</string>
 				<string>https://woowgames.com</string>
 				<string>http://woowgames.com</string>
+				<string>https://wordwall.net</string>
+				<string>http://wordwall.net</string>
 				<string>https://world-of-dungeons.de</string>
 				<string>http://world-of-dungeons.de</string>
 				<string>https://world-of-dungeons.fr</string>
@@ -8979,6 +9333,8 @@
 				<string>http://worldoftanks.eu</string>
 				<string>https://worldofwarcraft.com</string>
 				<string>http://worldofwarcraft.com</string>
+				<string>https://worldofwarplanes.com</string>
+				<string>http://worldofwarplanes.com</string>
 				<string>https://worldofwarships.com</string>
 				<string>http://worldofwarships.com</string>
 				<string>https://worldofwarships.eu</string>
@@ -9001,6 +9357,8 @@
 				<string>http://worms.zone</string>
 				<string>https://worthplaying.com</string>
 				<string>http://worthplaying.com</string>
+				<string>https://wotblitz.com</string>
+				<string>http://wotblitz.com</string>
 				<string>https://wotmud.org</string>
 				<string>http://wotmud.org</string>
 				<string>https://wow-europe.com</string>
@@ -9045,14 +9403,26 @@
 				<string>http://xblaster.spiele.de.yahoo.net</string>
 				<string>https://xbox-gamer.net</string>
 				<string>http://xbox-gamer.net</string>
+				<string>https://xbox-global.ifs.windows.com</string>
+				<string>http://xbox-global.ifs.windows.com</string>
+				<string>https://xbox-guide-public.rec.mp.microsoft.com</string>
+				<string>http://xbox-guide-public.rec.mp.microsoft.com</string>
 				<string>https://xbox.com</string>
 				<string>http://xbox.com</string>
+				<string>https://xbox.ipv6.microsoft.com</string>
+				<string>http://xbox.ipv6.microsoft.com</string>
+				<string>https://xboxab.com</string>
+				<string>http://xboxab.com</string>
+				<string>https://xboxab.net</string>
+				<string>http://xboxab.net</string>
 				<string>https://xboxgazette.com</string>
 				<string>http://xboxgazette.com</string>
 				<string>https://xboxlive.com</string>
 				<string>http://xboxlive.com</string>
 				<string>https://xboxottawa.ca</string>
 				<string>http://xboxottawa.ca</string>
+				<string>https://xboxservices.com</string>
+				<string>http://xboxservices.com</string>
 				<string>https://xdesign.cz</string>
 				<string>http://xdesign.cz</string>
 				<string>https://xdgames.net</string>
@@ -9101,6 +9471,8 @@
 				<string>http://xtruder.free.fr</string>
 				<string>https://xwars.fr</string>
 				<string>http://xwars.fr</string>
+				<string>https://xz.pphimalayanrt.com</string>
+				<string>http://xz.pphimalayanrt.com</string>
 				<string>https://y-games.ru</string>
 				<string>http://y-games.ru</string>
 				<string>https://y10.co</string>
@@ -9163,6 +9535,20 @@
 				<string>http://yohoho.io</string>
 				<string>https://yokogames.com</string>
 				<string>http://yokogames.com</string>
+				<string>https://yolk.best</string>
+				<string>http://yolk.best</string>
+				<string>https://yolk.life</string>
+				<string>http://yolk.life</string>
+				<string>https://yolk.monster</string>
+				<string>http://yolk.monster</string>
+				<string>https://yolk.quest</string>
+				<string>http://yolk.quest</string>
+				<string>https://yolk.rocks</string>
+				<string>http://yolk.rocks</string>
+				<string>https://yolk.tech</string>
+				<string>http://yolk.tech</string>
+				<string>https://yolk.today</string>
+				<string>http://yolk.today</string>
 				<string>https://yoo.ge</string>
 				<string>http://yoo.ge</string>
 				<string>https://yoogi.com</string>
@@ -9313,6 +9699,8 @@
 				<string>http://zuzubalandia.com.br</string>
 				<string>https://zwaard-steen.bene.ws</string>
 				<string>http://zwaard-steen.bene.ws</string>
+				<string>https://zygote.cafe</string>
+				<string>http://zygote.cafe</string>
 				<string>https://zylom.com</string>
 				<string>http://zylom.com</string>
 				<string>https://zylom.nl</string>
@@ -9323,30 +9711,6 @@
 				<string>http://zynga.com</string>
 				<string>https://zyraffa.pl</string>
 				<string>http://zyraffa.pl</string>
-				<string>https://platoapp.com</string>
-				<string>http://platoapp.com</string>
-				<string>https://playtropolis.com</string>
-				<string>http://playtropolis.com</string>
-				<string>https://paper.io</string>
-				<string>http://paper.io</string>
-				<string>https://2048.io</string>
-				<string>http://2048.io</string>
-				<string>https://bloxd.io</string>
-				<string>http://bloxd.io</string>
-				<string>https://veck.io</string>
-				<string>http://veck.io</string>
-				<string>https://meeland.io</string>
-				<string>http://meeland.io</string>
-				<string>https://rocketgoal.io</string>
-				<string>http://rocketgoal.io</string>
-				<string>https://poxel.io</string>
-				<string>http://poxel.io</string>
-				<string>https://gulper.io</string>
-				<string>http://gulper.io</string>
-				<string>https://gamekult.com</string>
-				<string>http://gamekult.com</string>
-				<string>https://antstream.com</string>
-				<string>http://antstream.com</string>
 			</array>
 		</dict>
 	</array>
