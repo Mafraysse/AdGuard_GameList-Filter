@@ -33,7 +33,7 @@ Le profil utilise le filtre natif Apple (`com.apple.webcontent-filter`) avec `De
 |--------|-------------|
 | `add_domains.sh` | Ajoute des domaines dans les deux listes. Vérifie les doublons. |
 | `remove_domain.sh` | Supprime un domaine des deux listes. |
-| `check_urls.sh` | Vérifie la disponibilité des URLs et supprime les domaines hors ligne. |
+| `check_urls.sh` / `check_urls.py` | Repère les domaines qui n'existent plus dans le DNS (NXDOMAIN sur deux résolveurs publics, contre-vérifié), sans rien modifier par défaut. Avec `--apply` : suppression après confirmation, puis régénération du profil Apple. |
 | `generate_mobileconfig.sh` | Génère le fichier `.mobileconfig` Apple depuis `Domain_list_raw.txt`. |
 
 #### Ajouter des domaines
@@ -50,8 +50,8 @@ Le profil utilise le filtre natif Apple (`com.apple.webcontent-filter`) avec `De
 
 #### Vérifier les URLs
 ```bash
-./check_urls.sh
-# Teste chaque URL, supprime automatiquement les domaines inaccessibles
+./check_urls.sh            # liste les domaines inexistants, ne modifie rien
+./check_urls.sh --apply    # supprime après confirmation et régénère le .mobileconfig
 ```
 
 #### Générer le profil Apple
@@ -100,7 +100,7 @@ The profile uses the native Apple web content filter (`com.apple.webcontent-filt
 |--------|-------------|
 | `add_domains.sh` | Adds domains to both lists. Checks for duplicates. |
 | `remove_domain.sh` | Removes a domain from both lists. |
-| `check_urls.sh` | Checks URL availability and removes unreachable domains. |
+| `check_urls.sh` / `check_urls.py` | Finds domains that no longer exist in DNS (NXDOMAIN on two public resolvers, double-checked); read-only by default. `--apply` removes them after confirmation and rebuilds the Apple profile. |
 | `generate_mobileconfig.sh` | Generates the Apple `.mobileconfig` file from `Domain_list_raw.txt`. |
 
 #### Add domains
@@ -117,8 +117,8 @@ The profile uses the native Apple web content filter (`com.apple.webcontent-filt
 
 #### Check URLs
 ```bash
-./check_urls.sh
-# Tests each URL, automatically removes unreachable domains
+./check_urls.sh            # lists non-existent domains, changes nothing
+./check_urls.sh --apply    # removes them after confirmation, rebuilds the .mobileconfig
 ```
 
 #### Generate Apple profile
