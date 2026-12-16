@@ -170,7 +170,10 @@ def main():
 
 def check_category(cat, a):
     entries = domains.load_or_exit(cat)
-    hosts = sorted({host_of(e) for e in entries if host_of(e)})
+    # Les adresses IP ne sont pas des noms DNS : elles paraîtraient toujours
+    # inexistantes (NXDOMAIN). On ne les vérifie pas, elles sont conservées.
+    hosts = sorted({host_of(e) for e in entries
+                    if host_of(e) and not domains.IPV4_RE.match(host_of(e))})
     print(f"\n=== {cat.name} : {len(hosts)} domaines à vérifier via {', '.join(a.resolvers)}…")
 
     t0 = time.time()

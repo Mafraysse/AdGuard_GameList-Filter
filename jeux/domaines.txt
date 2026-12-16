@@ -1,6 +1,5 @@
 01-topsites.com
 01jeux.net
-07video.com
 1000-spiele.de
 10001games.fr
 1000juegosfriv.com
@@ -45,7 +44,6 @@
 2dboy.com
 2ddepot.com
 2dplay.com
-2grandarcade.com
 2mjeux.com
 2tout2rien.fr
 300ad.com
@@ -71,11 +69,9 @@
 5000-jeux.fr
 555.nnov.ru
 555games.com
-5juegos.com
 5stone.net
 6000jeux.com
 650km.com
-666-games.org
 666games.net
 68.178.171.74
 6game.com
@@ -87,7 +83,6 @@
 9sur49.com
 a-mud.ru
 a-telecharger.com
-a1-games.com
 a10.com
 a12.ro
 a2zarcade.com
@@ -101,7 +96,6 @@ abcd.denis.free.fr
 abcjuegos.com
 abcjuegos.net
 abcya.com
-abermud.tripod.com
 absolutegames.net
 absolutist.com
 accel.game.covetfashion.com
@@ -124,7 +118,6 @@ addictive247.co.uk
 addictivegamez.com
 addictojeux.com
 addink.net
-adelian.net
 ademimot.com
 adforgames.com
 adogames.com
@@ -142,7 +135,6 @@ af.plit.dk
 afro-ninja.com
 aftenspill.no
 agame.com
-agame.me
 agamegame.net
 agentdunet.com
 agentdunet.free.fr
@@ -160,7 +152,6 @@ ajoutez.fr
 alawar.com
 alawar.fr
 albinoblacksheep.com
-albyor.net
 alchimiste-games.fr
 alex-soft.net
 alex.stacken.kth.se
@@ -168,7 +159,6 @@ alexagames.com
 alexo.org
 alfy.com
 algebra.best
-algebra.monster
 algebra.vip
 alidhan.net
 alkon.com.ar
@@ -192,7 +182,6 @@ anaitgames.com
 ancientlegion.com
 ancientsoft.com
 andkon.com
-andrew_seal.tripod.com
 angrybirds.com
 anguish.org
 aniga.me
@@ -278,7 +267,6 @@ astatix.com
 astroconquest.com
 astrodragon.com
 astroempires.com
-astronoid.net
 astucesjeuxloteries.com
 astwinds.com
 asuracomic.net
@@ -315,7 +303,6 @@ baidu.com
 baits.io
 bakno.com
 baknogames.com
-baldursgateworld.com
 ballerarcade.com
 balloons1.net
 bamanzi.github.io
@@ -363,7 +350,6 @@ benoldinggames.co.uk
 benz.be
 berzerkstudio.com
 besidegames.com
-best-arcade.net
 bestadservergames.com
 bestgames.com
 bestgamewallpapers.com
@@ -422,7 +408,6 @@ blizzard.de
 blizzardgames.cn
 blizzardguides.com
 blizzheart.com
-blobby-dungeon.com
 blobzone.com
 blockdrop.com
 blockland.us
@@ -434,7 +419,6 @@ blokus.com
 bloodwars.net
 blox.com
 bloxd.io
-blueblockgames.com
 bluemaxima.org
 bluemud.sourceforge.net
 blueskied.com
@@ -445,7 +429,6 @@ bmxgames123.com
 bnet.163.com
 bnet.cn
 boardgameman.com
-boitastar.net
 boiteajeux.net
 boladedragon.com
 bonk.io
@@ -518,7 +501,6 @@ c.mp3gate.ru
 c7i.ru
 caboucadin.com
 cache.download.turbopoker.fr
-cache.gamercreated.com
 cadomax.com
 cadovillage.com
 cafe.com
@@ -559,13 +541,11 @@ casinoroyale.free.fr
 castles.cc
 castor-web.com
 casualgameplay.com
-catmario.net
 catsuka.com
 cavernsofblood.com
 cdd.opogame.com
 cdn-factory.marketjs.com
 cdn.superbwallpapers.com
-cdn1-strangemusicinc.netdna-ssl.com
 celestia.online.fr
 celestus.fr
 cellardoorgames.com
@@ -639,7 +619,6 @@ cliquojeux.com
 clodogame.fr
 cloudsync-prod.s3.amazonaws.com
 club-games.com
-cmmuck.tripod.com
 cnop.net
 cod-france.com
 cod-gamer.net
@@ -724,9 +703,6 @@ crucijuegos.com
 crusadersthegame.com
 crystalsquid.com
 cs.stalker-game.com
-cs.vv.com
-csgo.wmsj.cn
-cubagames.com.br
 cubecraft.net
 cuisinejeux.com
 curvefever.com
@@ -833,7 +809,6 @@ dieudesjeux.com
 diggygames.com
 digiex.net
 digyourowngrave.com
-dimagames.com
 dindonsisland.free.fr
 dino-land.com
 dinogaia.com
@@ -849,10 +824,8 @@ divertissez-vous.com
 divogames.com
 divoke-kmene.sk
 djeux.web4all.fr
-dk-games.info
 dkick.net
 dl.steam.clngaa.com
-dl.steam.ksyna.com
 dl2.net
 dob5.com
 dodamateur.free.fr
@@ -879,7 +852,6 @@ dosgamesarchive.com
 dosgamesonline.com
 dot-invasion.com
 dot3dgames.com
-dota2.wmsj.cn
 dotjeux.com
 doublegames.biz
 doublegames.com
@@ -930,7 +902,6 @@ drommeholdet.dk
 dropkickthefaint.com
 drosi.de
 drugster.org
-dsrpg2.co.uk
 ducklings.io
 duel-de-mots.com
 dugout-online-espanol.blogspot.com
@@ -955,7 +926,6 @@ easports.com
 eastore.com
 easy.ac
 easyanticheat.net
-easymemory.my-free-games.com
 eaward.ru
 ecarteweb.com
 echalk.co.uk/maths/mathsmenu.html
@@ -982,7 +952,6 @@ eggsarecool.com
 eggshock.com
 eggshock.me
 eggshock.net
-eggshooter.best
 eggshooter.com
 eggwarfare.com
 eggwars.io
@@ -1069,7 +1038,6 @@ evony.com
 evowars.io
 evoworld.io
 ex-designz.net
-exceljuegos.com
 excellent-onlinecasinos.com
 excessively.net
 exdungeon.de
@@ -1103,7 +1071,6 @@ farmerama.de
 farmville.com
 fashiongames247.com
 fastgames.com
-fatal-destiny.com
 fdcmuck.gushi.org
 feenix.de
 fenomen-games.com
@@ -1179,7 +1146,6 @@ flashghetto.com
 flashghetto.de
 flashhouse.net
 flashigri.com
-flashkado.com
 flashoot.com
 flashotop.com
 flashpcgames.com
@@ -1230,7 +1196,6 @@ fr2db.fr
 fr9.es
 fract.org
 fred.ba.free.fr
-free-chess.net
 free-flash-games.fr
 free-game-downloads.mosw.com
 free-game.us
@@ -1310,7 +1275,6 @@ fukgames.com
 fullgames.cz
 fulltiltpoker.net
 fun.drno.de
-funanimaux.com
 funbrain.com
 funcraft.fr
 fungamelinks.com
@@ -1363,7 +1327,6 @@ galaxywars.fr
 galaxywars.it
 gallendor.pl
 galtro.xyz
-gam3rsonline.com
 gamasutra.com
 game-attitude.com
 game-car.com
@@ -1371,13 +1334,11 @@ game-game.com
 game-game.fr
 game-game.sk
 game-guide.fr
-game-guide.info
 game-monitor.com
 game-pad.fr
 game-prize.com
 game-remakes.com
 game-revolution.com
-game-sphere.fr
 game-toplist.de
 game-up.fr
 game.163.com
@@ -1472,7 +1433,6 @@ gameinferno.fr
 gameinformer.com
 gameinparis.com
 gameinsociety.com
-gamejacket.net
 gamejoystick.com
 gamekicker.com
 gamekit.com
@@ -1548,19 +1508,15 @@ gamerswanted.com
 gamersyde.com
 gamertagpics.com
 gamerulez.net
-gamerwindow.com
 gamerz.be
 gamerzlove.com
-gamerzonline.eu
 gamerzonline.fr
 games-flash.fr
 games-flash.ru
 games-for-free.net
 games-geeks.fr
 games-soft.net
-games-tgbmx-ipad.ilabs.nu
 games-time.com
-games.3conline.net
 games.aol.com
 games.bitcoin.com
 games.ca
@@ -1608,14 +1564,12 @@ games144.com
 games17.com
 games1729.com
 games2.com
-games202.com
 games235.com
 games247.com
 games24x7.com
 games252.com
 games288.com
 games2download.com
-games2dress.com
 games2rule.com
 games2win.com
 games321.net
@@ -1640,7 +1594,6 @@ games678.com
 games68.com
 games724.com
 games77.com
-games87.com
 games8888.com
 games89.com
 games9000.com
@@ -1672,7 +1625,6 @@ gamesetwatch.com
 gameseverytime.com
 gamesforgirlz.net
 gamesforkids.net
-gamesforum.ca
 gamesfreak.net
 gamesfree.ca
 gamesfree.com
@@ -1744,7 +1696,6 @@ gamesumo.com
 gamesunblocked.disqus.com
 gamesunblocked.us
 gamesville.com
-gamesville.lycos.com
 gameswave.com
 gameswf.com
 gamesx.com.br
@@ -1821,7 +1772,6 @@ gdgames.com.mx
 gdrfantasy.it
 geforcenow.com
 gembly.fr
-generation-game.com
 generationsims3.com
 genetique.biz
 geno.org
@@ -1886,7 +1836,6 @@ gobattle.io
 goblinkeeper.com
 godofwar.com
 godwarriors.com
-gog-cdn-lumen.secure2.footprint.net
 gog-statics.com
 gog.com
 gogalaxy.com
@@ -1903,7 +1852,6 @@ golfabode.com
 golfhooked.com
 gondal.de
 gonetolunch.com
-goodgame-empire.com
 goodgameempire.fr
 goodgameempire.sk
 goodgames.com.au
@@ -1954,7 +1902,6 @@ grilles-sudoku.com
 grocado.com
 groovyjava.com
 groupme.com
-grrlswrrld.com
 gry.hitz.pl
 grylogiczne.onet.pl
 gta-4.fr
@@ -1970,7 +1917,6 @@ guitarflash.com
 gulper.io
 gummigeruch.de
 gunandgame.com
-gungamesgun.net
 gunzonline.com
 gusandco.net
 gx-mod.com
@@ -1987,7 +1933,6 @@ hackedonlinegames.com
 hackertyper.com
 haepi.de
 hajapaciencia.com.br
-hajuu.com
 halifax.it
 hallofheroes.free.fr
 halloweengames.us
@@ -2013,7 +1958,6 @@ harvestopia.de
 hasbro.com/en-us
 hattrick.ws
 hdblog.net
-hdrlying.com
 headsgames.com
 heat-clan.gr
 heavengames.com
@@ -2030,7 +1974,6 @@ heroesofwarcraft.nainwak.org
 heroslife.com
 herozerogame.com
 hfb.piranho.de
-hiddenninjagames.com
 hiervard.ru
 high-scores.eu
 higopage.com
@@ -2066,7 +2009,6 @@ hotadventuregames.com
 hotbargames.com
 hotflashgames.com
 hotgames.uflaz.com
-hotgames4u.net
 hotgamesonly.com
 hotgirlsgames.net
 hotheadgames.com
@@ -2081,7 +2023,6 @@ hry.cz
 hry.in
 hry.net
 hry.sk
-hry24.sk
 hrydnes.cz
 hryzadarmo.sk
 hryzdarma.sk
@@ -2094,12 +2035,10 @@ humanorganising.org
 humblebundle.com
 hyjoo.com
 hype.games
-hypergrav.com
 i-mockery.com
 i-rpg.net
 i1237.photobucket.com
 i6.com
-iamboredr.com
 ibibo.com
 icefighter.com
 icefighter.de
@@ -2211,7 +2150,6 @@ javagame.net
 javagameplay.com
 javagames.ru
 javanoid.com
-javermeu.tripod.com
 jayisgames.com
 jdejuegos.com
 jdr-delain.net
@@ -2259,7 +2197,6 @@ jeudeloie.free.fr
 jeudemailles.com
 jeuenligne.org
 jeuflashgratuit.free.fr
-jeugratuit.org
 jeuplusoumoins.com
 jeurpg.fr
 jeusolitairegratuit.free.fr
@@ -2270,17 +2207,14 @@ jeux-2-filles.com
 jeux-2-filles.net
 jeux-2-guerre.fr
 jeux-2-sport.com
-jeux-2-voitures.fr
 jeux-alternatifs.com
 jeux-animaux.fr
 jeux-arcade-gratuits.com
 jeux-blog.fr
 jeux-course.net
 jeux-cuisine.info
-jeux-de-fille.biz
 jeux-de-fille.net
 jeux-de-fille.org
-jeux-de-foot.fr
 jeux-de-mario.com
 jeux-de-mario.fr
 jeux-de-naruto.com
@@ -2322,7 +2256,6 @@ jeux-score.com
 jeux-sport-gratuit.com
 jeux-sport.fr
 jeux-strategie.com
-jeux-themes.com
 jeux-video-gratuits.net
 jeux-video-news.com
 jeux-video.ch
@@ -2339,17 +2272,14 @@ jeux.creabar.com
 jeux.fm
 jeux.fr
 jeux.gratuits.ergo.free.fr
-jeux.im
 jeux.larousse.fr
 jeux.lycos.fr
 jeux.madmoizelle.com
 jeux.meteocity.com
 jeux.net
-jeux.nu
 jeux.org
 jeux.pmc.free.fr
 jeux.ps3gamers.fr
-jeux.sport.fr
 jeux.sport4fun.com
 jeux123.fr
 jeux23d.com
@@ -2366,7 +2296,6 @@ jeux51.com
 jeux7.fr
 jeuxanimes.com
 jeuxatheme.free.fr
-jeuxaz.com
 jeuxben10.fr
 jeuxbingo.com
 jeuxcamion.fr
@@ -2409,7 +2338,6 @@ jeuxfun.net
 jeuxgratis.com
 jeuxgratos.net
 jeuxgratuit-flash.com
-jeuxgratuit.eu
 jeuxgratuit.org
 jeuxgratuitflash.com
 jeuxgratuits-fr.com
@@ -2431,7 +2359,6 @@ jeuxmariogratuits.fr
 jeuxmmorpg.com
 jeuxonline.info
 jeuxpo.com
-jeuxpour.net
 jeuxpourenfants.org
 jeuxpourlafamille.com
 jeuxpourtoutpetit.com
@@ -2551,7 +2478,6 @@ juegosabiertos.com
 juegosagogo.com
 juegosarea.com
 juegosdeamigos.com
-juegosdecarreras.net
 juegosdechicas.com
 juegosdeescape.net
 juegosdefutbol.net
@@ -2560,14 +2486,12 @@ juegosdiarios.com
 juegosdiarios.ws
 juegosestupidos.com.ar
 juegosfatal.com
-juegosfera.net
 juegosflasheros.com
 juegosflashgratis.com.mx
 juegosgratis1x.com
 juegosgratisde.com
 juegosgratisinternet.com
 juegosgt.com
-juegosguays.es
 juegosinfantilespum.com
 juegosipo.com
 juegosjuegos.com
@@ -2578,7 +2502,6 @@ juegosmix.com
 juegosnova.com
 juegosole.com
 juegosonline.cl
-juegosonlineflash.com
 juegossssss.blogspot.com
 juegostetris.com
 juegostiros.net
@@ -2647,7 +2570,6 @@ kidcity.be
 kidsclae.com
 kidsgamehouse.com
 kidshub.org
-killerviral.com
 killgames.fr
 killthefly.com
 killthezombies.com
@@ -2714,7 +2636,6 @@ kuzeo.com
 kwikgames.com
 kyucon.com
 labelle-fille.com
-labomoto.com
 labrute.com
 labrute.fr
 lac.pl
@@ -2770,7 +2691,6 @@ lemondedessorciers.com
 lemuria.hu
 lenouveaumonde.org
 lensmoor.org
-lepasspass.com
 leroidesanes.free.fr
 les-millis.com
 les-sims3.fr
@@ -2814,7 +2734,6 @@ lofd.de
 login.footcup.fr
 loglod.com
 loisirsjeux10.free.fr
-lojrafalasonline.com
 lol.riotgames.com
 lolbeans.io
 lolesports.com
@@ -2825,7 +2744,6 @@ looki.de
 looland.forumactif.com
 loopio.fr
 lordofultima.com
-lordsofheroes.com
 lost-kingdom.forumactif.com
 lost-realms.org
 lostvectors.com
@@ -2853,7 +2771,6 @@ macrojuegos.com
 mad-data.com
 madalin-cars-multiplayer.com
 maelstromgames.co.uk
-mafiafamily.org
 mage-l-ascension.forumactif.com
 magic-country.com
 magic-ville.com
@@ -2868,7 +2785,6 @@ mahjongg.ch
 mahjonggames.com
 mahjonggames4all.com
 mahjonggratuit.fr
-mahjonggratuit.net
 mahjonggratuit.org
 mahjongjeux.com
 maidmarian.com
@@ -2880,18 +2796,15 @@ malavida.com
 mamytwink.com
 mana-world.niceboard.com
 managames.com
-manager-football.org
 managerzone.com
 mandategame.com
 mangafox.me
 manhunt.ucoz.com
 maniacworld.com
-maniajuegos.com
 maniaplanet.com
 mansion.com
 mansioncasino.com
 manualdohomemmoderno.com.br
-manuscritdesames.com
 maps4heroes.com
 marapets.com
 marioflash.org
@@ -2914,7 +2827,6 @@ mathactivity.xyz
 mathdrills.info
 mathdrills.life
 mathfun.rocks
-mathgames-online.com
 mathgames.world
 mathlete.fun
 mathlete.pro
@@ -2951,10 +2863,8 @@ merc.zone
 meristation.com
 merome.net
 merourlair.free.fr
-mes-jeux-gratuits.net
 mesjeuxvirtuels.com
 mestoiger.com
-metadatagames.org
 metagames-eu.com
 metaldamage.com
 metaldamage.com.pt
@@ -3047,11 +2957,9 @@ mojang.com
 mojehry.cz
 mokuton.forumactif.com
 molleindustria.it
-momentomori.net
 mon-commerce-virtuel.fr
 monchaton.com
 monchval.com
-mondeninja.com
 mondespersistants.com
 mondocarto.com
 mondocuisto.com
@@ -3136,7 +3044,6 @@ mythicspoiler.com
 n-gage.com
 n1mariogames.com
 nadirim.com
-nainternaute.com
 nainwak.com
 namcogames.com
 namuhon.com
@@ -3180,8 +3087,6 @@ newgamernation.com
 newgrounds.com
 news.dengeki.com
 newsandentertainment.com
-newtsplay.com
-nexgenwars.com
 nextlevelgamer.com
 nfs5.gamesweb.com
 ngi.it
@@ -3300,7 +3205,6 @@ onlinegames.sk
 onlinegames247.net
 onlinegames32.com
 onlinegamesareanichemarket.wordpress.com
-onlinegamesonly.com
 onlinegamesquad.com
 onlinehelicoptergame.com
 onlinehry.new-world.cz
@@ -3343,7 +3247,6 @@ oyun.milliyet.com.tr
 oyun.mynet.com
 oyun27.com
 oyungemisi.com
-oyunik.com
 oyunkuzusu.com
 oyunlar2.org
 oyunskor.com
@@ -3359,7 +3262,6 @@ pandaf.free.fr
 pandafgolf.com
 pandagolf.com
 pandami.free.fr
-panfu.fr
 panhistoria.com
 panzerrush.com
 papajogos.com.br
@@ -3420,7 +3322,6 @@ pequejuegos.com
 perlesdubac.fr
 permainanonline.com
 petitbacenligne.net
-phantom-quest.com
 pharaonvallee.com
 phatnav.com
 phelios.com
@@ -3511,13 +3412,10 @@ playkeepout.com
 playmaniagames.com.ar
 plaync.co.kr
 playok.com
-playonline.cz
 playonlineflashgamesfree.com
 playonlinux.com
-playpacman.net
 playr.co.uk
 playrix.com
-playrun3unblocked.com
 playstation-cloud.com
 playstation-cloud.net
 playstation.com
@@ -3613,10 +3511,8 @@ puissance-4.com
 puissance-gamers.com
 purefelinity.com
 putlocker1.com
-putlocker32.com
 putlocker9.com
 puzz.com
-puzzle-game-download.com
 puzzle-online.com
 puzzle.jp
 puzzledepot.com
@@ -3639,7 +3535,6 @@ quichante.com
 quick.games.free.fr
 quickflashgames.com
 quickpayout.com
-quiz-fabrik.de
 quizmaster.at
 quizshow-trainingslager.de
 quoverbis.com
@@ -3654,7 +3549,6 @@ radgametools.com
 radicalplay.com
 radio.com
 radorz.com
-ragdollcannon.net
 raid.land
 rail-nation.com
 rainbowanimations.com
@@ -3695,7 +3589,6 @@ relite.org
 renaissancekingdoms.com
 rendez-vous-jeux.fr
 rene-84.com
-republic-of-gamers.fr
 republik-dionysos.de
 repuls.io
 residentevilcenter.net
@@ -3899,7 +3792,6 @@ simcookie.com
 simfoot.com
 simplemu.onlineroleplay.com
 simply-land.com
-simsgamer.com
 simviation.com
 sinisterworld.com
 sinuousgame.com
@@ -3927,7 +3819,6 @@ slot-machine-games.net
 slothmud.org
 slotsjam.com
 slovenciny.gamesweb.sk
-slrpg.com
 smartgames.com
 smartgameslive.com
 smartjeux.com
@@ -3964,7 +3855,6 @@ somethingreallyfunny.com
 sonicgames.ws
 sonicteam.com
 sonyentertainmentnetwork.com
-sorpiland.com
 soscerveau.com
 sotb.free.fr
 soulbound.at
@@ -4002,7 +3892,6 @@ spelo.se
 spelpunt.nl
 spelunkyworld.com
 spider-solitaire.fr
-spidermangames.info
 spidersolitaire.org
 spiderwolf.net
 spielaffe.de
@@ -4042,14 +3931,12 @@ sponsorads.de
 sport4fun.fr
 sportgames247.com
 sportsbook.com
-sportsgamesnow.com
 sportsjeu.com
 spotgames.fr
 spwebgames.com
 squarefuse.com
 squareport.de
 ssega.com
-ssl-lvlt.cdn.ea.com
 ssrpg.forumpro.fr
 st.dl.bscstorage.net
 st.dl.eccdnx.com
@@ -4068,7 +3955,6 @@ stargate.trooper.free.fr
 stargateatlantis.forumactif.com
 starsheep.net
 starsue.net
-startgamenow.com
 startgames.nl
 startlapjatekok.hu
 startrek.crocevia.it
@@ -4076,7 +3962,6 @@ starwars-kotor.forumactif.fr
 starwarsclub.org
 starwarslerpg.free.fr
 starwarsmush.com
-static.mygamecover.com
 station.sony.com
 statuspage.io
 stavela.cz
@@ -4093,7 +3978,6 @@ steamcontent.com
 steamdeck.com
 steamgames.com
 steampipe.akamaized.net
-steampipe.steamcontent.tnkjmec.com
 steampower1830.com
 steampowered.com
 steampowered.com.8686c.com
@@ -4195,7 +4079,6 @@ tcgplayer.com
 tdrgame.free.fr
 teagames.com
 team-aaa.com
-team4f1.com
 teamball.io
 techunblocked.org
 teddygames.com
@@ -4261,7 +4144,6 @@ thejab.com
 thejigsawpuzzles.com
 thekeep.net
 thelast.io
-thelasttube.com
 thelord.cl
 themafiaboss.com
 themanaworld.org
@@ -4308,7 +4190,6 @@ toby-land.com
 todojuegos.com
 todojuegosgratis.es
 todooflash.com
-todosjuegosgratis.es
 toilokdo.com
 tombraiderchronicles.com
 tomcatsoft.com
@@ -4436,21 +4317,17 @@ unblocked-games-77.com
 unblocked-games-by-dylan.disqus.com
 unblocked.ist
 unblocked.lol
-unblockedarcade.com
 unblockedgames.blogbucket.org
 unblockedgames.co
 unblockedgames.school
-unblockedgames.space
 unblockedgames.teamopolis.com
 unblockedgames6.com
 unblockedgames66.net
 unblockedgames66.org
 unblockedgames77.net
 unblockedgamescentral.com
-unblockedgamesite.com
 unblockedgamespage.com
 unblockedgameszone.com
-unblockedonlinegames.net
 unblockedstuff.synthasite.com
 unblockedtanktrouble.com
 undeadreport.com
@@ -4511,7 +4388,6 @@ vertex.io
 vertigogaming.net
 verycd.com
 verygames.net
-vevogames.com
 vgamenetwork.com
 vicaluna.blogspot.com
 victor-lerat.fr
@@ -4521,7 +4397,6 @@ videogamessuck.com
 videojuegos.adnstream.tv
 videojuegos.com
 videojuegos.tv
-videos-delires.com
 videosxjuegos.blogspot.com
 vidreel.com
 viensjouer.com
@@ -4586,7 +4461,6 @@ watchsouthparkonline.net
 wax.co.za
 waytoobored.com
 weareplaystation.fr
-web-arcade.com
 web.icq.com
 webcrosswords.com
 webgame.cz
@@ -4619,7 +4493,6 @@ wiigen.fr
 wildsnake.com
 winky.com
 winterwolves.com
-wiokado.com
 wiw.mail.ru
 wixgame.com
 wixgames.co.uk
@@ -4650,7 +4523,6 @@ worldofwarcraft.com
 worldofwarplanes.com
 worldofwarships.com
 worldofwarships.eu
-worldsendradio.com
 worldshardestgame.info
 worldshardestgame.org
 worldshardestgame3.com
@@ -4682,7 +4554,6 @@ xavbox.free.fr
 xavboxwii.com
 xblaster.spiele.de.yahoo.net
 xbox-gamer.net
-xbox-global.ifs.windows.com
 xbox-guide-public.rec.mp.microsoft.com
 xbox.com
 xbox.ipv6.microsoft.com
@@ -4718,7 +4589,6 @@ xtruder.free.fr
 xwars.fr
 xz.pphimalayanrt.com
 y-games.ru
-y10.co
 y10.com
 y2kpbem.iwarp.com
 y3.com
@@ -4744,7 +4614,6 @@ yetisports.fr
 yetisports.org
 ymori.com
 ymusk.sourceforge.net
-yofunclub.com
 yogames.net
 yohoho.io
 yokogames.com
@@ -4764,7 +4633,6 @@ youngbond.com
 youremgn.com
 yourfungames.com
 yousaytoo.com
-youtube-video-download.com
 yoyogames.com
 yssingeaux.free.fr
 yugioh.warnerbros.com
