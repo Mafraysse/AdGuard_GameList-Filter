@@ -56,6 +56,40 @@ Les profils utilisent le filtre web intégré d'Apple (`com.apple.webcontent-fil
 
 > ⚠️ **Limite Apple :** la [documentation d'Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommande de ne pas dépasser **500 adresses** dans `DenyListURLs`. Chaque domaine n'y figure qu'une fois, en `https://`. Le profil messageries respecte cette limite, mais les profils jeux (~7 100 adresses) et réseaux sociaux (~960) la dépassent. Apple ne précise pas ce qui se passe au-delà : testez le blocage sur un appareil avant tout déploiement. Pour une couverture complète, préférez AdGuard Home.
 
+### Minecraft Education
+
+La liste **jeux** bloque Minecraft grand public, mais trois de ses règles bloquent aussi des adresses dont [Minecraft Education](https://education.minecraft.net) a besoin :
+
+| Règle de la liste jeux | Ce qu'elle bloque pour Minecraft Education |
+|------------------------|--------------------------------------------|
+| `\|\|minecraft.net^` | `education.minecraft.net` : bibliothèque de mondes et de leçons |
+| `\|\|minecraft-services.net^` | multijoueur et bibliothèque |
+| `\|\|xboxlive.com^` | bibliothèque et leçon de démonstration (service XForge) |
+
+Si votre établissement utilise Minecraft Education avec AdGuard Home, ajoutez ces exceptions dans **Filtres → Règles de filtrage personnalisées**. Elles rouvrent uniquement les adresses de Minecraft Education listées par Microsoft ; le jeu grand public reste bloqué :
+
+```text
+@@||education.minecraft.net^
+@@||client.discovery.minecraft-services.net^
+@@||authorization.franchise.minecraft-services.net^
+@@||signal.franchise.minecraft-services.net^
+@@||xforge.xboxlive.com^
+@@||xforgeassets001.xboxlive.com^
+@@||xforgeassets002.xboxlive.com^
+```
+
+Microsoft prévient que ces sous-domaines peuvent changer sans préavis. Si Minecraft Education ne fonctionne toujours pas, remplacez-les par les exceptions larges recommandées par Microsoft. Elles rouvrent davantage de services Xbox et Minecraft :
+
+```text
+@@||education.minecraft.net^
+@@||minecraft-services.net^
+@@||xboxlive.com^
+```
+
+Les autres adresses utilisées par Minecraft Education (connexion Microsoft, MakeCode, Immersive Reader…) ne sont bloquées par aucune de nos listes, mais elles doivent rester accessibles dans vos autres filtres. Liste complète : [URLs used by Minecraft Education](https://edusupport.minecraft.net/hc/en-us/articles/360047118992).
+
+Les profils Apple ne sont pas concernés : ils recherchent le texte `https://minecraft.net` dans l'adresse visitée, et ce texte n'apparaît pas dans `https://education.minecraft.net`.
+
 ### Organisation du dépôt
 
 ```text
@@ -169,6 +203,40 @@ The profiles use Apple's built-in web content filter (`com.apple.webcontent-filt
 - Unlike AdGuard lists, a profile does not update itself: reinstall it to apply a new version. The new version replaces the old one.
 
 > ⚠️ **Apple limit:** [Apple's documentation](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommends no more than **500 URLs** in `DenyListURLs`. Each domain is listed only once, with `https://`. The messaging profile is within this limit, but the games (~7,100 URLs) and social networks (~960) profiles exceed it. Apple does not say what happens beyond the limit: test blocking on a device before deploying. For full coverage, use AdGuard Home instead.
+
+### Minecraft Education
+
+The **games** list blocks consumer Minecraft, but three of its rules also block addresses that [Minecraft Education](https://education.minecraft.net) needs:
+
+| Games list rule | What it blocks for Minecraft Education |
+|-----------------|----------------------------------------|
+| `\|\|minecraft.net^` | `education.minecraft.net`: world and lesson library |
+| `\|\|minecraft-services.net^` | multiplayer and library |
+| `\|\|xboxlive.com^` | library and demo lesson (XForge service) |
+
+If your school uses Minecraft Education with AdGuard Home, add these exceptions in **Filters → Custom filtering rules**. They only reopen the Minecraft Education addresses listed by Microsoft; the consumer game stays blocked:
+
+```text
+@@||education.minecraft.net^
+@@||client.discovery.minecraft-services.net^
+@@||authorization.franchise.minecraft-services.net^
+@@||signal.franchise.minecraft-services.net^
+@@||xforge.xboxlive.com^
+@@||xforgeassets001.xboxlive.com^
+@@||xforgeassets002.xboxlive.com^
+```
+
+Microsoft warns that these subdomains may change without notice. If Minecraft Education still does not work, replace them with the broader exceptions Microsoft recommends. They reopen more Xbox and Minecraft services:
+
+```text
+@@||education.minecraft.net^
+@@||minecraft-services.net^
+@@||xboxlive.com^
+```
+
+The other addresses Minecraft Education uses (Microsoft sign-in, MakeCode, Immersive Reader…) are not blocked by any of our lists, but they must stay reachable in your other filters. Full list: [URLs used by Minecraft Education](https://edusupport.minecraft.net/hc/en-us/articles/360047118992).
+
+Apple profiles are not affected: they look for the text `https://minecraft.net` in the visited address, and that text does not appear in `https://education.minecraft.net`.
 
 ### Repository layout
 
