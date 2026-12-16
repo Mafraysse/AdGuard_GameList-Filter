@@ -1,3 +1,4 @@
 .DS_Store
 dead_domains_*.txt
 restored_domains_*.txt
+.claude/
