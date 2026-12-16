@@ -17,9 +17,9 @@ Trois catégories, utilisables séparément ou ensemble :
 
 | Catégorie | Contenu | Domaines |
 |-----------|---------|----------|
-| [`jeux/`](jeux/) | Jeux en ligne, jeux navigateur, plateformes de jeux (Steam, EA, Blizzard, Roblox…) | ~4 800 |
+| [`jeux/`](jeux/) | Jeux en ligne, jeux navigateur, plateformes de jeux (Steam, EA, Blizzard, Roblox…) | ~7 100 |
 | [`messageries/`](messageries/) | Messageries instantanées (WhatsApp, Telegram, Signal, Viber, WeChat, Slack, Skype…) | ~50 |
-| [`reseaux-sociaux/`](reseaux-sociaux/) | Réseaux sociaux (TikTok, Instagram, Facebook, X, Snapchat, Discord, Pinterest, Twitch…) | ~970 |
+| [`reseaux-sociaux/`](reseaux-sociaux/) | Réseaux sociaux (TikTok, Instagram, Facebook, X, Snapchat, Discord, Pinterest, Twitch…) | ~960 |
 
 ### Installation
 
@@ -54,7 +54,7 @@ Les profils utilisent le filtre web intégré d'Apple (`com.apple.webcontent-fil
 - Les trois profils peuvent être installés **ensemble** sur le même appareil.
 - Contrairement à AdGuard, un profil ne se met pas à jour tout seul : réinstallez-le pour appliquer une nouvelle version. Il remplace alors l'ancien.
 
-> ⚠️ **Limite Apple :** la [documentation d'Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommande de ne pas dépasser **500 adresses** dans `DenyListURLs`. Chaque domaine n'y figure qu'une fois, en `https://`. Le profil messageries respecte cette limite, mais les profils jeux (~4 800 adresses) et réseaux sociaux (~970) la dépassent. Apple ne précise pas ce qui se passe au-delà : testez le blocage sur un appareil avant tout déploiement. Pour une couverture complète, préférez AdGuard Home.
+> ⚠️ **Limite Apple :** la [documentation d'Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommande de ne pas dépasser **500 adresses** dans `DenyListURLs`. Chaque domaine n'y figure qu'une fois, en `https://`. Le profil messageries respecte cette limite, mais les profils jeux (~7 100 adresses) et réseaux sociaux (~960) la dépassent. Apple ne précise pas ce qui se passe au-delà : testez le blocage sur un appareil avant tout déploiement. Pour une couverture complète, préférez AdGuard Home.
 
 ### Organisation du dépôt
 
@@ -101,7 +101,7 @@ Prérequis : Python 3, sans aucune dépendance (macOS ou Linux). Catégories : `
 Par sécurité, si plus de 15 % des domaines paraissent inexistants, la suppression est bloquée : le DNS est probablement filtré.
 
 #### Réintégrer des domaines retirés à tort
-En mars 2026, l'ancien script de vérification, basé sur wget, a retiré environ 6 500 domaines de la liste jeux, dont des sites toujours actifs. `jeux/restore_candidates.txt` recense les domaines retirés au fil de l'historique git.
+En mars 2026, l'ancien script de vérification, basé sur wget, a retiré environ 6 500 domaines de la liste jeux, dont des sites toujours actifs. `jeux/restore_candidates.txt` recense les domaines retirés au fil de l'historique git. Une première réintégration a eu lieu le 16/12/2026 : 2 388 domaines ont été remis, après avoir écarté les domaines parkés (à vendre), les pages Google Sites disparues et les domaines hors sujet ou indispensables (YouTube, Windows…). Avant toute nouvelle réintégration, relisez la liste produite.
 ```bash
 ./check_urls.py --restore jeux/restore_candidates.txt           # affiche ceux qui existent encore
 ./check_urls.py --restore jeux/restore_candidates.txt --apply   # les réintègre et régénère les listes
@@ -131,9 +131,9 @@ Three categories, usable separately or together (folder names are in French):
 
 | Category | Content | Domains |
 |----------|---------|---------|
-| [`jeux/`](jeux/) (games) | Online games, browser games, gaming platforms (Steam, EA, Blizzard, Roblox…) | ~4,800 |
+| [`jeux/`](jeux/) (games) | Online games, browser games, gaming platforms (Steam, EA, Blizzard, Roblox…) | ~7,100 |
 | [`messageries/`](messageries/) (messaging) | Instant messaging (WhatsApp, Telegram, Signal, Viber, WeChat, Slack, Skype…) | ~50 |
-| [`reseaux-sociaux/`](reseaux-sociaux/) (social networks) | Social networks (TikTok, Instagram, Facebook, X, Snapchat, Discord, Pinterest, Twitch…) | ~970 |
+| [`reseaux-sociaux/`](reseaux-sociaux/) (social networks) | Social networks (TikTok, Instagram, Facebook, X, Snapchat, Discord, Pinterest, Twitch…) | ~960 |
 
 ### Installation
 
@@ -168,7 +168,7 @@ The profiles use Apple's built-in web content filter (`com.apple.webcontent-filt
 - All three profiles can be installed **together** on the same device.
 - Unlike AdGuard lists, a profile does not update itself: reinstall it to apply a new version. The new version replaces the old one.
 
-> ⚠️ **Apple limit:** [Apple's documentation](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommends no more than **500 URLs** in `DenyListURLs`. Each domain is listed only once, with `https://`. The messaging profile is within this limit, but the games (~4,800 URLs) and social networks (~970) profiles exceed it. Apple does not say what happens beyond the limit: test blocking on a device before deploying. For full coverage, use AdGuard Home instead.
+> ⚠️ **Apple limit:** [Apple's documentation](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommends no more than **500 URLs** in `DenyListURLs`. Each domain is listed only once, with `https://`. The messaging profile is within this limit, but the games (~7,100 URLs) and social networks (~960) profiles exceed it. Apple does not say what happens beyond the limit: test blocking on a device before deploying. For full coverage, use AdGuard Home instead.
 
 ### Repository layout
 
@@ -215,7 +215,7 @@ Requirements: Python 3, no dependencies (macOS or Linux). Categories: `jeux`, `m
 As a safeguard, removal is blocked if more than 15% of domains look non-existent, since DNS is then probably being filtered.
 
 #### Restore wrongly removed domains
-In March 2026, the old wget-based check script removed about 6,500 domains from the games list, including sites that were still active. `jeux/restore_candidates.txt` lists the domains removed over the git history.
+In March 2026, the old wget-based check script removed about 6,500 domains from the games list, including sites that were still active. `jeux/restore_candidates.txt` lists the domains removed over the git history. A first restore was done on 2026-12-16: 2,388 domains were put back, after excluding parked (for sale) domains, dead Google Sites pages and off-topic or essential domains (YouTube, Windows…). Review the generated list before any new restore.
 ```bash
 ./check_urls.py --restore jeux/restore_candidates.txt           # lists those that still exist
 ./check_urls.py --restore jeux/restore_candidates.txt --apply   # restores them and rebuilds the lists
