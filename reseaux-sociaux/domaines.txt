@@ -114,7 +114,6 @@ discordapp.io
 discordapp.net
 discordcdn.com
 discordmerch.com
-discordpartygames.com
 discordsays.com
 discordstatus.com
 djsumdog.com
@@ -206,7 +205,6 @@ facebook-studio.com
 facebook-support.org
 facebook-texas-holdem.com
 facebook-texas-holdem.net
-facebook.br
 facebook.ca
 facebook.cc
 facebook.com
@@ -396,7 +394,6 @@ fb.watch
 fbacebook.com
 fbbmarket.com
 fbboostyourbusiness.com
-fbcdn-a.akamaihd.net
 fbcdn.com
 fbcdn.net
 fbf8.com
@@ -622,7 +619,6 @@ linkedin.be
 linkedin.cn
 linkedin.com
 linkedin.nl
-linkedin.qtlcdn.com
 livellosegreto.it
 liverail.com
 liverail.tv
@@ -818,7 +814,6 @@ ruhr.social
 s3-toot-io.b-cdn.net
 sauropods.win
 sc-cdn.net
-sect.sunbutt.faith
 sfba.social
 shitposter.world
 shopfacebook.com
@@ -913,7 +908,6 @@ varishangout.net
 vcldn.s3.amazonaws.com
 viewpointsfromfacebook.com
 vine.co
-vk-cdn.me
 vk-cdn.net
 vk-portal.net
 vk.cc
@@ -921,7 +915,6 @@ vk.com
 vk.design
 vk.link
 vk.me
-vkcache.com
 vkgo.app
 vklive.app
 vkmessenger.app

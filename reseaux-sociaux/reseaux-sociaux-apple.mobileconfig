@@ -5,7 +5,7 @@
 	<key>PayloadDisplayName</key>
 	<string>Filtre web – Réseaux sociaux</string>
 	<key>PayloadDescription</key>
-	<string>Bloque 971 domaines : réseaux sociaux (TikTok, Instagram, Facebook, X, Discord…).</string>
+	<string>Bloque 964 domaines : réseaux sociaux (TikTok, Instagram, Facebook, X, Discord…).</string>
 	<key>PayloadIdentifier</key>
 	<string>com.gamestreamingsocial.socialnetworks</string>
 	<key>PayloadType</key>
@@ -151,7 +151,6 @@
 				<string>https://discordapp.net</string>
 				<string>https://discordcdn.com</string>
 				<string>https://discordmerch.com</string>
-				<string>https://discordpartygames.com</string>
 				<string>https://discordsays.com</string>
 				<string>https://discordstatus.com</string>
 				<string>https://djsumdog.com</string>
@@ -243,7 +242,6 @@
 				<string>https://facebook-support.org</string>
 				<string>https://facebook-texas-holdem.com</string>
 				<string>https://facebook-texas-holdem.net</string>
-				<string>https://facebook.br</string>
 				<string>https://facebook.ca</string>
 				<string>https://facebook.cc</string>
 				<string>https://facebook.com</string>
@@ -433,7 +431,6 @@
 				<string>https://fbacebook.com</string>
 				<string>https://fbbmarket.com</string>
 				<string>https://fbboostyourbusiness.com</string>
-				<string>https://fbcdn-a.akamaihd.net</string>
 				<string>https://fbcdn.com</string>
 				<string>https://fbcdn.net</string>
 				<string>https://fbf8.com</string>
@@ -659,7 +656,6 @@
 				<string>https://linkedin.cn</string>
 				<string>https://linkedin.com</string>
 				<string>https://linkedin.nl</string>
-				<string>https://linkedin.qtlcdn.com</string>
 				<string>https://livellosegreto.it</string>
 				<string>https://liverail.com</string>
 				<string>https://liverail.tv</string>
@@ -855,7 +851,6 @@
 				<string>https://s3-toot-io.b-cdn.net</string>
 				<string>https://sauropods.win</string>
 				<string>https://sc-cdn.net</string>
-				<string>https://sect.sunbutt.faith</string>
 				<string>https://sfba.social</string>
 				<string>https://shitposter.world</string>
 				<string>https://shopfacebook.com</string>
@@ -950,7 +945,6 @@
 				<string>https://vcldn.s3.amazonaws.com</string>
 				<string>https://viewpointsfromfacebook.com</string>
 				<string>https://vine.co</string>
-				<string>https://vk-cdn.me</string>
 				<string>https://vk-cdn.net</string>
 				<string>https://vk-portal.net</string>
 				<string>https://vk.cc</string>
@@ -958,7 +952,6 @@
 				<string>https://vk.design</string>
 				<string>https://vk.link</string>
 				<string>https://vk.me</string>
-				<string>https://vkcache.com</string>
 				<string>https://vkgo.app</string>
 				<string>https://vklive.app</string>
 				<string>https://vkmessenger.app</string>

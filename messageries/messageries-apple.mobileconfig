@@ -5,7 +5,7 @@
 	<key>PayloadDisplayName</key>
 	<string>Filtre web – Messageries</string>
 	<key>PayloadDescription</key>
-	<string>Bloque 54 domaines : messageries instantanées (WhatsApp, Telegram, Signal, Viber…).</string>
+	<string>Bloque 53 domaines : messageries instantanées (WhatsApp, Telegram, Signal, Viber…).</string>
 	<key>PayloadIdentifier</key>
 	<string>com.gamestreamingsocial.messaging</string>
 	<key>PayloadType</key>
@@ -62,7 +62,6 @@
 				<string>https://tdesktop.com</string>
 				<string>https://telega.one</string>
 				<string>https://telegra.ph</string>
-				<string>https://telegram-cdn.org</string>
 				<string>https://telegram.dog</string>
 				<string>https://telegram.me</string>
 				<string>https://telegram.org</string>

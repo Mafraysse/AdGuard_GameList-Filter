@@ -32,7 +32,6 @@
 ||tdesktop.com^
 ||telega.one^
 ||telegra.ph^
-||telegram-cdn.org^
 ||telegram.dog^
 ||telegram.me^
 ||telegram.org^
