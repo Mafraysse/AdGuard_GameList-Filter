@@ -41,9 +41,9 @@ Chaque règle bloque le domaine **et tous ses sous-domaines** (`||exemple.com^`)
 
 | Catégorie | Profil |
 |-----------|--------|
-| Jeux | [`jeux/jeux-apple.mobileconfig`](jeux/jeux-apple.mobileconfig) |
+| Jeux | [`jeux/apple/`](jeux/apple/) : **15 profils** (`jeux-apple-01.mobileconfig` à `jeux-apple-15.mobileconfig`), à installer tous |
 | Messageries | [`messageries/messageries-apple.mobileconfig`](messageries/messageries-apple.mobileconfig) |
-| Réseaux sociaux | [`reseaux-sociaux/reseaux-sociaux-apple.mobileconfig`](reseaux-sociaux/reseaux-sociaux-apple.mobileconfig) |
+| Réseaux sociaux | [`reseaux-sociaux/apple/`](reseaux-sociaux/apple/) : **2 profils** (`reseaux-sociaux-apple-01.mobileconfig` et `reseaux-sociaux-apple-02.mobileconfig`), à installer tous les deux |
 
 1. Téléchargez le fichier (bouton « Download raw file » sur GitHub) et transférez-le sur l'appareil : AirDrop, courriel ou app Fichiers.
 2. Ouvrez-le, puis allez dans **Réglages → Profil téléchargé → Installer**.
@@ -51,10 +51,15 @@ Chaque règle bloque le domaine **et tous ses sous-domaines** (`||exemple.com^`)
 Les profils utilisent le filtre web intégré d'Apple (`com.apple.webcontent-filter`, clé `DenyListURLs`) :
 
 - **iOS / iPadOS 16 ou plus récent** : installables sur des appareils **non supervisés**. Avant iOS 16, ce type de profil exige un appareil supervisé.
-- Les trois profils peuvent être installés **ensemble** sur le même appareil.
+- Les profils de toutes les catégories peuvent être installés **ensemble** sur le même appareil.
 - Contrairement à AdGuard, un profil ne se met pas à jour tout seul : réinstallez-le pour appliquer une nouvelle version. Il remplace alors l'ancien.
 
-> ⚠️ **Limite Apple :** la [documentation d'Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommande de ne pas dépasser **500 adresses** dans `DenyListURLs`. Chaque domaine n'y figure qu'une fois, en `https://`. Le profil messageries respecte cette limite, mais les profils jeux (~7 100 adresses) et réseaux sociaux (~960) la dépassent. Apple ne précise pas ce qui se passe au-delà : testez le blocage sur un appareil avant tout déploiement. Pour une couverture complète, préférez AdGuard Home.
+> ⚠️ **Limite Apple :** la [documentation d'Apple](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommande de ne pas dépasser **500 adresses** dans `DenyListURLs`. Chaque domaine n'y figure qu'une fois, en `https://`.
+>
+> - **Jeux** (~7 100 adresses, 15 profils) et **réseaux sociaux** (~960 adresses, 2 profils) : la liste est découpée en profils de 500 adresses au plus, par ordre alphabétique. Installez **tous** les profils de la catégorie : chacun ne bloque que sa partie de la liste (sa description indique la plage couverte, par exemple « de barajando.com à cookieclickerunblocked.com »). Le profil `01` remplace l'ancien profil unique de la catégorie s'il est installé. Un ajout ou un retrait de domaine décale le découpage : à chaque mise à jour, réinstallez tous les profils de la catégorie et supprimez ceux dont le numéro n'existe plus.
+> - **Messageries** (~50 adresses) : un seul profil, dans la limite.
+>
+> Testez le blocage sur un appareil avant tout déploiement, en particulier avec plusieurs profils installés. Pour une couverture complète, préférez AdGuard Home.
 
 ### Minecraft Education
 
@@ -96,7 +101,8 @@ Les profils Apple ne sont pas concernés : ils recherchent le texte `https://min
 jeux/                 messageries/          reseaux-sociaux/
 ├── domaines.txt      ├── domaines.txt      ├── domaines.txt          ← source, seul fichier à modifier
 ├── jeux-adguard.txt  ├── messageries-…     ├── reseaux-sociaux-…     ← générés
-└── jeux-apple.…      └── …                 └── …
+└── apple/            └── messageries-…     └── apple/
+    └── jeux-apple-…                            └── reseaux-sociaux-… ← générés, 500 adresses max chacun
 domains.py            ← générateur et gestion des domaines
 check_urls.py         ← détection des domaines qui n'existent plus
 ```
@@ -189,9 +195,9 @@ Each rule blocks the domain **and all its subdomains** (`||example.com^`). A few
 
 | Category | Profile |
 |----------|---------|
-| Games | [`jeux/jeux-apple.mobileconfig`](jeux/jeux-apple.mobileconfig) |
+| Games | [`jeux/apple/`](jeux/apple/): **15 profiles** (`jeux-apple-01.mobileconfig` to `jeux-apple-15.mobileconfig`), install them all |
 | Messaging | [`messageries/messageries-apple.mobileconfig`](messageries/messageries-apple.mobileconfig) |
-| Social networks | [`reseaux-sociaux/reseaux-sociaux-apple.mobileconfig`](reseaux-sociaux/reseaux-sociaux-apple.mobileconfig) |
+| Social networks | [`reseaux-sociaux/apple/`](reseaux-sociaux/apple/): **2 profiles** (`reseaux-sociaux-apple-01.mobileconfig` and `reseaux-sociaux-apple-02.mobileconfig`), install both |
 
 1. Download the file (GitHub's "Download raw file" button) and send it to the device by AirDrop, email or the Files app.
 2. Open it, then go to **Settings → Profile Downloaded → Install**.
@@ -199,10 +205,15 @@ Each rule blocks the domain **and all its subdomains** (`||example.com^`). A few
 The profiles use Apple's built-in web content filter (`com.apple.webcontent-filter`, `DenyListURLs` key):
 
 - **iOS / iPadOS 16 or later**: can be installed on **unsupervised** devices. Before iOS 16, this profile type requires a supervised device.
-- All three profiles can be installed **together** on the same device.
+- The profiles of all categories can be installed **together** on the same device.
 - Unlike AdGuard lists, a profile does not update itself: reinstall it to apply a new version. The new version replaces the old one.
 
-> ⚠️ **Apple limit:** [Apple's documentation](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommends no more than **500 URLs** in `DenyListURLs`. Each domain is listed only once, with `https://`. The messaging profile is within this limit, but the games (~7,100 URLs) and social networks (~960) profiles exceed it. Apple does not say what happens beyond the limit: test blocking on a device before deploying. For full coverage, use AdGuard Home instead.
+> ⚠️ **Apple limit:** [Apple's documentation](https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.webcontent-filter.yaml) recommends no more than **500 URLs** in `DenyListURLs`. Each domain is listed only once, with `https://`.
+>
+> - **Games** (~7,100 URLs, 15 profiles) and **social networks** (~960 URLs, 2 profiles): the list is split into profiles of at most 500 URLs each, in alphabetical order. Install **all** profiles of the category: each one blocks only its part of the list (its description gives the range it covers, for example "de barajando.com à cookieclickerunblocked.com"). Profile `01` replaces the category's former single profile if it is installed. Adding or removing a domain shifts the split: on every update, reinstall all profiles of the category and remove any whose number no longer exists.
+> - **Messaging** (~50 URLs): a single profile, within the limit.
+>
+> Test blocking on a device before deploying, especially with several profiles installed. For full coverage, use AdGuard Home instead.
 
 ### Minecraft Education
 
@@ -244,7 +255,8 @@ Apple profiles are not affected: they look for the text `https://minecraft.net` 
 jeux/                 messageries/          reseaux-sociaux/
 ├── domaines.txt      ├── domaines.txt      ├── domaines.txt          ← source, the only file to edit
 ├── jeux-adguard.txt  ├── messageries-…     ├── reseaux-sociaux-…     ← generated
-└── jeux-apple.…      └── …                 └── …
+└── apple/            └── messageries-…     └── apple/
+    └── jeux-apple-…                            └── reseaux-sociaux-… ← generated, 500 URLs max each
 domains.py            ← generator and domain management
 check_urls.py         ← finds domains that no longer exist
 ```

@@ -3,6 +3,8 @@
 
 Dans chaque dossier de catégorie, domaines.txt est la seule source. La liste
 AdGuard et le profil Apple en sont générés : on ne les modifie jamais à la main.
+Au-delà de 500 domaines, une catégorie peut être découpée en plusieurs profils
+Apple (dossier apple/) : Apple recommande au plus 500 adresses par filtre.
 
 Usage :
   ./domains.py build [catégorie ...]        # normalise les sources (tri, doublons),
@@ -41,6 +43,7 @@ class Category:
     identifier: str      # PayloadIdentifier du profil Apple (ne pas changer : sert
                          # à remplacer le profil déjà installé sur les appareils)
     legacy_adguard: str = ""   # ancien emplacement conservé pour les abonnements
+    split_apple: bool = False  # profils Apple découpés par tranches de MAX_URLS
 
     @property
     def folder(self):
@@ -58,19 +61,31 @@ class Category:
     def mobileconfig(self):
         return self.folder / f"{self.key}-apple.mobileconfig"
 
+    @property
+    def apple_folder(self):
+        return self.folder / "apple"
+
+    def mobileconfig_part(self, i):
+        return self.apple_folder / f"{self.key}-apple-{i:02d}.mobileconfig"
+
 
 CATEGORIES = {c.key: c for c in (
     Category("jeux", "Jeux",
              "sites de jeux en ligne, de jeux web et les plateformes de jeux",
              "com.gamestreamingsocial.webcontentfilter",
-             legacy_adguard="AdGuard_games_streaming_social_list.txt"),
+             legacy_adguard="AdGuard_games_streaming_social_list.txt",
+             split_apple=True),
     Category("messageries", "Messageries",
              "messageries instantanées (WhatsApp, Telegram, Signal, Viber…)",
              "com.gamestreamingsocial.messaging"),
     Category("reseaux-sociaux", "Réseaux sociaux",
              "réseaux sociaux (TikTok, Instagram, Facebook, X, Discord…)",
-             "com.gamestreamingsocial.socialnetworks"),
+             "com.gamestreamingsocial.socialnetworks",
+             split_apple=True),
 )}
+
+# Apple : « Limit the number of these URLs to no more than 500 » (DenyListURLs).
+MAX_URLS = 500
 
 VERSION_RE = re.compile(r"^! Version: (.+)$", re.M)
 
@@ -173,15 +188,23 @@ def render_adguard(cat, entries, path):
     return "\n".join(header) + "\n\n" + rules
 
 
-def render_mobileconfig(cat, entries):
+def render_mobileconfig(cat, entries, part=None, total=None):
+    """Profil Apple d'une catégorie, ou de la tranche part/total d'une catégorie
+    découpée. La tranche 1 garde l'identifiant de l'ancien profil unique : en
+    l'installant, iOS remplace ce profil au lieu de l'ajouter."""
+    identifier = cat.identifier if not part or part == 1 else f"{cat.identifier}.{part:02d}"
     # UUID déterministes : le fichier ne change que si la liste change.
-    filter_id = cat.identifier + ".filter"
-    profile_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, cat.identifier)).upper()
+    filter_id = identifier + ".filter"
+    profile_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, identifier)).upper()
     payload_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, filter_id)).upper()
     content_uuid = str(uuid.uuid5(uuid.NAMESPACE_DNS, filter_id + ".content")).upper()
-    name = escape(cat.name)
+    name = escape(cat.name + (f" ({part}/{total})" if part else ""))
+    description = f"Bloque {len(entries)} domaines : {cat.description}."
+    if part:
+        description += (f" Partie {part} sur {total} (de {entries[0]} à {entries[-1]}) :"
+                        f" installez les {total} profils pour bloquer toute la liste.")
     # Une seule adresse par domaine, en https:// : Apple recommande au plus
-    # 500 adresses dans DenyListURLs.
+    # MAX_URLS adresses dans DenyListURLs.
     urls = "".join(f"\t\t\t\t<string>https://{escape(e)}</string>\n" for e in entries)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -190,9 +213,9 @@ def render_mobileconfig(cat, entries):
 	<key>PayloadDisplayName</key>
 	<string>Filtre web – {name}</string>
 	<key>PayloadDescription</key>
-	<string>Bloque {len(entries)} domaines : {escape(cat.description)}.</string>
+	<string>{escape(description)}</string>
 	<key>PayloadIdentifier</key>
-	<string>{cat.identifier}</string>
+	<string>{identifier}</string>
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
@@ -229,16 +252,26 @@ def render_mobileconfig(cat, entries):
 
 
 def outputs(cat, entries):
+    """Renvoie (entrées triées, {fichier: contenu}, fichiers générés obsolètes)."""
     entries = sorted(set(entries))
     files = {
         cat.source: "".join(e + "\n" for e in entries),
         cat.adguard: render_adguard(cat, entries, cat.adguard),
-        cat.mobileconfig: render_mobileconfig(cat, entries),
     }
+    if cat.split_apple:
+        parts = [entries[i:i + MAX_URLS] for i in range(0, len(entries), MAX_URLS)]
+        for i, part in enumerate(parts, 1):
+            files[cat.mobileconfig_part(i)] = render_mobileconfig(cat, part, i, len(parts))
+    else:
+        files[cat.mobileconfig] = render_mobileconfig(cat, entries)
     if cat.legacy_adguard:
         legacy = HERE / cat.legacy_adguard
         files[legacy] = render_adguard(cat, entries, legacy)
-    return entries, files
+    # Profils d'un ancien découpage (liste raccourcie) ou d'avant le découpage.
+    generated = set(cat.apple_folder.glob(f"{cat.key}-apple-*.mobileconfig"))
+    generated.add(cat.mobileconfig)
+    obsolete = sorted(p for p in generated if p.exists() and p not in files)
+    return entries, files, obsolete
 
 
 def write_if_changed(path, content):
@@ -252,11 +285,16 @@ def build(cat, entries=None, quiet=False):
     """Écrit la source normalisée et les fichiers générés d'une catégorie."""
     if entries is None:
         entries = load_or_exit(cat)
-    entries, files = outputs(cat, entries)
+    entries, files, obsolete = outputs(cat, entries)
     for path, content in files.items():
+        path.parent.mkdir(exist_ok=True)
         changed = write_if_changed(path, content)
         if not quiet:
             print(f"{'✅ mis à jour' if changed else '·  inchangé  '} : {rel(path)}")
+    for path in obsolete:
+        path.unlink()
+        if not quiet:
+            print(f"🗑  supprimé   : {rel(path)}")
     if not quiet:
         n_paths = sum("/" in e for e in entries)
         print(f"   {cat.name} : {len(entries)} entrées"
@@ -288,9 +326,10 @@ def cmd_check(args):
             print(f"❌ {cat.name} : entrées invalides\n" + "\n".join(errors))
             ok = False
             continue
-        _, files = outputs(cat, entries)
+        _, files, obsolete = outputs(cat, entries)
         stale = [rel(p) for p, c in files.items()
                  if not p.exists() or p.read_text(encoding="utf-8") != c]
+        stale += [f"{rel(p)} (à supprimer)" for p in obsolete]
         if stale:
             print(f"❌ {cat.name} : pas à jour : " + ", ".join(stale))
             ok = False
